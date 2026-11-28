@@ -175,7 +175,7 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.73,
+            "play_rate": 5.74,
             "avg_place": 4.41,
             "top4_rate": 0.516,
             "win_rate": 0.129,
@@ -184,12 +184,12 @@
                 "Sejuani",
                 "Alistar",
                 "Maokai",
-                "Taric"
+                "Hecarim"
             ]
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
-            "play_rate": 4.25,
+            "play_rate": 4.26,
             "avg_place": 4.4,
             "top4_rate": 0.515,
             "win_rate": 0.133,
@@ -204,15 +204,15 @@
         {
             "name": "Armadura de Warmog",
             "play_rate": 4.12,
-            "avg_place": 4.3,
+            "avg_place": 4.31,
             "top4_rate": 0.536,
             "win_rate": 0.13699999999999998,
             "top_users": [
                 "Maokai",
                 "Sejuani",
                 "Alistar",
-                "Taric",
-                "Hecarim"
+                "Hecarim",
+                "Taric"
             ]
         },
         {
@@ -245,7 +245,7 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.12,
+            "play_rate": 3.13,
             "avg_place": 4.36,
             "top4_rate": 0.526,
             "win_rate": 0.133,
@@ -260,7 +260,7 @@
         {
             "name": "Gume do Infinito",
             "play_rate": 2.95,
-            "avg_place": 4.33,
+            "avg_place": 4.34,
             "top4_rate": 0.527,
             "win_rate": 0.14300000000000002,
             "top_users": [
@@ -268,7 +268,7 @@
                 "Camille",
                 "Sivir",
                 "Xayah",
-                "Ezreal"
+                "Dragão Ancião"
             ]
         },
         {
@@ -281,8 +281,8 @@
                 "Hecarim",
                 "Sejuani",
                 "Maokai",
-                "Vi",
-                "Lillia"
+                "Lillia",
+                "Vi"
             ]
         },
         {
@@ -290,7 +290,7 @@
             "play_rate": 2.37,
             "avg_place": 4.2,
             "top4_rate": 0.556,
-            "win_rate": 0.147,
+            "win_rate": 0.14800000000000002,
             "top_users": [
                 "Morgana",
                 "Cassiopeia",
@@ -310,12 +310,12 @@
                 "Rubrivirim",
                 "Sivir",
                 "Xayah",
-                "Varus"
+                "Dragão Ancião"
             ]
         },
         {
             "name": "Pistola Laminar Hextec",
-            "play_rate": 2.1,
+            "play_rate": 2.11,
             "avg_place": 4.18,
             "top4_rate": 0.561,
             "win_rate": 0.13699999999999998,
@@ -338,14 +338,14 @@
                 "Ashe",
                 "Morgana",
                 "Kog'Maw",
-                "Sivir"
+                "Dragão Ancião"
             ]
         },
         {
             "name": "Efeito Azul",
             "play_rate": 2.06,
             "avg_place": 4.2,
-            "top4_rate": 0.557,
+            "top4_rate": 0.5579999999999999,
             "win_rate": 0.14800000000000002,
             "top_users": [
                 "Karma",
@@ -357,9 +357,9 @@
         },
         {
             "name": "Luvas do Ladrão",
-            "play_rate": 2,
+            "play_rate": 2.01,
             "avg_place": 4.1,
-            "top4_rate": 0.5720000000000001,
+            "top4_rate": 0.5710000000000001,
             "win_rate": 0.159,
             "top_users": [
                 "Diana",
@@ -384,5 +384,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-11-28T00:28:34-03:00"
+    "fetched_at": "2026-11-28T16:05:59-03:00"
 }
