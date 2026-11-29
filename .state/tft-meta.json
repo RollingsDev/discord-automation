@@ -10,7 +10,7 @@
             "play_rate": 0.32,
             "avg_place": 4,
             "top4_rate": 0.608,
-            "win_rate": 0.105,
+            "win_rate": 0.106,
             "units": [
                 "Xayah",
                 "Hecarim",
@@ -23,8 +23,8 @@
             ],
             "unit_items": {
                 "Hecarim": [
-                    "Placa Gargolítica",
                     "Capa de Fogo Solar",
+                    "Placa Gargolítica",
                     "Juramento do Protetor"
                 ],
                 "Mamãe Bicuda": [
@@ -47,9 +47,9 @@
         {
             "name": "Vanguarda Morgana & Alune",
             "play_rate": 0.58,
-            "avg_place": 4.03,
-            "top4_rate": 0.574,
-            "win_rate": 0.213,
+            "avg_place": 4.07,
+            "top4_rate": 0.564,
+            "win_rate": 0.212,
             "units": [
                 "Diana",
                 "Fiddlesticks",
@@ -57,7 +57,7 @@
                 "Azuporã",
                 "Rakan",
                 "Morgana",
-                "Ivern",
+                "Ashe",
                 "Taric"
             ],
             "unit_items": {
@@ -68,9 +68,6 @@
                 "Morgana": [
                     "Cajado do Vazio",
                     "Morellonomicon",
-                    "Pistola Laminar Hextec"
-                ],
-                "Ivern": [
                     "Lança de Shojin"
                 ]
             }
@@ -78,9 +75,9 @@
         {
             "name": "Sabugueiro Ezreal",
             "play_rate": 0.38,
-            "avg_place": 4.11,
-            "top4_rate": 0.5529999999999999,
-            "win_rate": 0.20600000000000002,
+            "avg_place": 4.1,
+            "top4_rate": 0.5539999999999999,
+            "win_rate": 0.207,
             "units": [
                 "Alistar",
                 "Ezreal",
@@ -145,7 +142,7 @@
             "name": "Colosso Zyra & Amumu",
             "play_rate": 0.1,
             "avg_place": 4.18,
-            "top4_rate": 0.563,
+            "top4_rate": 0.562,
             "win_rate": 0.13,
             "units": [
                 "Yorick",
@@ -155,13 +152,13 @@
                 "Maokai",
                 "Rakan",
                 "Sejuani",
-                "Nidalee"
+                "Sivir"
             ],
             "unit_items": {
                 "Zyra": [
                     "Pistola Laminar Hextec",
                     "Cajado do Arcanjo",
-                    "Cajado do Vazio"
+                    "Lança de Shojin"
                 ],
                 "Amumu": [
                     "Capa de Fogo Solar",
@@ -171,9 +168,8 @@
                 "Maokai": [
                     "Armadura de Warmog"
                 ],
-                "Nidalee": [
-                    "Cajado do Arcanjo",
-                    "Lâmina da Fúria de Guinsoo"
+                "Sivir": [
+                    "Efeito Vermelho"
                 ]
             }
         }
@@ -201,8 +197,8 @@
             "win_rate": 0.133,
             "top_users": [
                 "Mamãe Bicuda",
-                "Rengar",
                 "Master Yi",
+                "Rengar",
                 "Tristana",
                 "Azir"
             ]
@@ -217,13 +213,13 @@
                 "Maokai",
                 "Sejuani",
                 "Alistar",
-                "Hecarim",
-                "Taric"
+                "Taric",
+                "Hecarim"
             ]
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.81,
+            "play_rate": 3.82,
             "avg_place": 4.29,
             "top4_rate": 0.5379999999999999,
             "win_rate": 0.14400000000000002,
@@ -231,13 +227,13 @@
                 "Yunara",
                 "Sivir",
                 "Teemo",
-                "Zyra",
-                "Ahri"
+                "Ahri",
+                "Zyra"
             ]
         },
         {
             "name": "Semblante Espiritual",
-            "play_rate": 3.25,
+            "play_rate": 3.26,
             "avg_place": 4.25,
             "top4_rate": 0.546,
             "win_rate": 0.139,
@@ -287,21 +283,21 @@
                 "Hecarim",
                 "Sejuani",
                 "Maokai",
-                "Lillia",
-                "Vi"
+                "Vi",
+                "Lillia"
             ]
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.37,
+            "play_rate": 2.38,
             "avg_place": 4.2,
             "top4_rate": 0.556,
-            "win_rate": 0.147,
+            "win_rate": 0.14800000000000002,
             "top_users": [
                 "Morgana",
                 "Cassiopeia",
-                "Zyra",
                 "LeBlanc",
+                "Zyra",
                 "Soraka"
             ]
         },
@@ -384,11 +380,11 @@
             "top_users": [
                 "Ivern",
                 "Morgana",
-                "Lillia",
                 "Kennen",
+                "Lillia",
                 "Hecarim"
             ]
         }
     ],
-    "fetched_at": "2026-11-28T23:34:57-03:00"
+    "fetched_at": "2026-11-29T16:31:19-03:00"
 }
