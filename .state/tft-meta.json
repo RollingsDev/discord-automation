@@ -8,7 +8,7 @@
         {
             "name": "Fera do Rift Mamãe Bicuda & Hecarim",
             "play_rate": 0.32,
-            "avg_place": 4.01,
+            "avg_place": 4,
             "top4_rate": 0.608,
             "win_rate": 0.105,
             "units": [
@@ -34,19 +34,22 @@
                 ],
                 "Krugue": [
                     "Capa de Fogo Solar",
-                    "Proteção Imutável"
+                    "Placa Gargolítica"
                 ],
                 "Zyra": [
                     "Emblema de Fumegante"
+                ],
+                "Azir": [
+                    "Lâmina da Fúria de Guinsoo"
                 ]
             }
         },
         {
             "name": "Vanguarda Morgana & Alune",
             "play_rate": 0.58,
-            "avg_place": 4.07,
-            "top4_rate": 0.564,
-            "win_rate": 0.212,
+            "avg_place": 4.03,
+            "top4_rate": 0.574,
+            "win_rate": 0.213,
             "units": [
                 "Diana",
                 "Fiddlesticks",
@@ -54,7 +57,7 @@
                 "Azuporã",
                 "Rakan",
                 "Morgana",
-                "Ashe",
+                "Ivern",
                 "Taric"
             ],
             "unit_items": {
@@ -65,6 +68,9 @@
                 "Morgana": [
                     "Cajado do Vazio",
                     "Morellonomicon",
+                    "Pistola Laminar Hextec"
+                ],
+                "Ivern": [
                     "Lança de Shojin"
                 ]
             }
@@ -72,9 +78,9 @@
         {
             "name": "Sabugueiro Ezreal",
             "play_rate": 0.38,
-            "avg_place": 4.1,
-            "top4_rate": 0.5539999999999999,
-            "win_rate": 0.207,
+            "avg_place": 4.11,
+            "top4_rate": 0.5529999999999999,
+            "win_rate": 0.20600000000000002,
             "units": [
                 "Alistar",
                 "Ezreal",
@@ -99,7 +105,7 @@
         {
             "name": "Vivaz Azir & Rammus",
             "play_rate": 0.17,
-            "avg_place": 4.13,
+            "avg_place": 4.14,
             "top4_rate": 0.5720000000000001,
             "win_rate": 0.132,
             "units": [
@@ -160,7 +166,7 @@
                 "Amumu": [
                     "Capa de Fogo Solar",
                     "Centelha Iônica",
-                    "Coração Inabalável"
+                    "Placa Gargolítica"
                 ],
                 "Maokai": [
                     "Armadura de Warmog"
@@ -290,7 +296,7 @@
             "play_rate": 2.37,
             "avg_place": 4.2,
             "top4_rate": 0.556,
-            "win_rate": 0.14800000000000002,
+            "win_rate": 0.147,
             "top_users": [
                 "Morgana",
                 "Cassiopeia",
@@ -309,16 +315,16 @@
                 "Yunara",
                 "Rubrivirim",
                 "Sivir",
-                "Xayah",
-                "Dragão Ancião"
+                "Dragão Ancião",
+                "Xayah"
             ]
         },
         {
             "name": "Pistola Laminar Hextec",
             "play_rate": 2.11,
-            "avg_place": 4.18,
+            "avg_place": 4.19,
             "top4_rate": 0.561,
-            "win_rate": 0.13699999999999998,
+            "win_rate": 0.136,
             "top_users": [
                 "Cassiopeia",
                 "Mamãe Bicuda",
@@ -345,7 +351,7 @@
             "name": "Efeito Azul",
             "play_rate": 2.06,
             "avg_place": 4.2,
-            "top4_rate": 0.5579999999999999,
+            "top4_rate": 0.557,
             "win_rate": 0.14800000000000002,
             "top_users": [
                 "Karma",
@@ -378,11 +384,11 @@
             "top_users": [
                 "Ivern",
                 "Morgana",
-                "Kennen",
                 "Lillia",
+                "Kennen",
                 "Hecarim"
             ]
         }
     ],
-    "fetched_at": "2026-11-28T16:05:59-03:00"
+    "fetched_at": "2026-11-28T23:34:57-03:00"
 }
