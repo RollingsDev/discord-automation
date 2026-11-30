@@ -10,7 +10,7 @@
             "play_rate": 0.32,
             "avg_place": 4,
             "top4_rate": 0.608,
-            "win_rate": 0.106,
+            "win_rate": 0.105,
             "units": [
                 "Xayah",
                 "Hecarim",
@@ -30,11 +30,11 @@
                 "Mamãe Bicuda": [
                     "Lâmina da Fúria de Guinsoo",
                     "Determinação Titânica",
-                    "Pistola Laminar Hextec"
+                    "Lâmina Mortal"
                 ],
                 "Krugue": [
                     "Capa de Fogo Solar",
-                    "Placa Gargolítica"
+                    "Proteção Imutável"
                 ],
                 "Zyra": [
                     "Emblema de Fumegante"
@@ -46,10 +46,10 @@
         },
         {
             "name": "Vanguarda Morgana & Alune",
-            "play_rate": 0.58,
-            "avg_place": 4.07,
-            "top4_rate": 0.564,
-            "win_rate": 0.212,
+            "play_rate": 0.59,
+            "avg_place": 4.06,
+            "top4_rate": 0.5660000000000001,
+            "win_rate": 0.213,
             "units": [
                 "Diana",
                 "Fiddlesticks",
@@ -73,35 +73,8 @@
             }
         },
         {
-            "name": "Sabugueiro Ezreal",
-            "play_rate": 0.38,
-            "avg_place": 4.1,
-            "top4_rate": 0.5539999999999999,
-            "win_rate": 0.207,
-            "units": [
-                "Alistar",
-                "Ezreal",
-                "Ornn",
-                "LeBlanc",
-                "Fiddlesticks",
-                "Hecarim",
-                "Soraka",
-                "Kennen"
-            ],
-            "unit_items": {
-                "Ezreal": [
-                    "Gume do Infinito",
-                    "Lâmina Mortal",
-                    "Último Sussurro"
-                ],
-                "Fiddlesticks": [
-                    "Emblema de Sabugueiro"
-                ]
-            }
-        },
-        {
             "name": "Vivaz Azir & Rammus",
-            "play_rate": 0.17,
+            "play_rate": 0.18,
             "avg_place": 4.14,
             "top4_rate": 0.5720000000000001,
             "win_rate": 0.132,
@@ -139,6 +112,39 @@
             }
         },
         {
+            "name": "Sabugueiro Ezreal",
+            "play_rate": 0.47,
+            "avg_place": 4.18,
+            "top4_rate": 0.5379999999999999,
+            "win_rate": 0.201,
+            "units": [
+                "Alistar",
+                "Ezreal",
+                "Ornn",
+                "Xayah",
+                "LeBlanc",
+                "Hecarim",
+                "Aphelios",
+                "Lillia"
+            ],
+            "unit_items": {
+                "Ezreal": [
+                    "Gume do Infinito",
+                    "Lâmina Mortal",
+                    "Último Sussurro"
+                ],
+                "Xayah": [
+                    "Lâmina da Fúria de Guinsoo"
+                ],
+                "Hecarim": [
+                    "Capa de Fogo Solar"
+                ],
+                "Aphelios": [
+                    "Emblema de Sabugueiro"
+                ]
+            }
+        },
+        {
             "name": "Colosso Zyra & Amumu",
             "play_rate": 0.1,
             "avg_place": 4.18,
@@ -152,24 +158,25 @@
                 "Maokai",
                 "Rakan",
                 "Sejuani",
-                "Sivir"
+                "Nidalee"
             ],
             "unit_items": {
                 "Zyra": [
                     "Pistola Laminar Hextec",
                     "Cajado do Arcanjo",
-                    "Lança de Shojin"
+                    "Cajado do Vazio"
                 ],
                 "Amumu": [
                     "Capa de Fogo Solar",
                     "Centelha Iônica",
-                    "Placa Gargolítica"
+                    "Proteção Imutável"
                 ],
                 "Maokai": [
                     "Armadura de Warmog"
                 ],
-                "Sivir": [
-                    "Efeito Vermelho"
+                "Nidalee": [
+                    "Cajado do Arcanjo",
+                    "Cajado do Vazio"
                 ]
             }
         }
@@ -275,7 +282,7 @@
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.47,
+            "play_rate": 2.46,
             "avg_place": 4.17,
             "top4_rate": 0.563,
             "win_rate": 0.15,
@@ -310,8 +317,8 @@
             "top_users": [
                 "Yunara",
                 "Rubrivirim",
-                "Sivir",
                 "Dragão Ancião",
+                "Sivir",
                 "Xayah"
             ]
         },
@@ -386,5 +393,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-11-29T16:31:19-03:00"
+    "fetched_at": "2026-11-29T23:54:41-03:00"
 }
