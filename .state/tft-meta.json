@@ -184,7 +184,7 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.74,
+            "play_rate": 5.75,
             "avg_place": 4.41,
             "top4_rate": 0.516,
             "win_rate": 0.129,
@@ -193,7 +193,7 @@
                 "Sejuani",
                 "Alistar",
                 "Maokai",
-                "Hecarim"
+                "Taric"
             ]
         },
         {
@@ -204,15 +204,15 @@
             "win_rate": 0.133,
             "top_users": [
                 "Mamãe Bicuda",
-                "Master Yi",
                 "Rengar",
+                "Master Yi",
                 "Tristana",
                 "Azir"
             ]
         },
         {
             "name": "Armadura de Warmog",
-            "play_rate": 4.12,
+            "play_rate": 4.13,
             "avg_place": 4.31,
             "top4_rate": 0.536,
             "win_rate": 0.13699999999999998,
@@ -220,15 +220,15 @@
                 "Maokai",
                 "Sejuani",
                 "Alistar",
-                "Taric",
-                "Hecarim"
+                "Hecarim",
+                "Taric"
             ]
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.82,
+            "play_rate": 3.83,
             "avg_place": 4.29,
-            "top4_rate": 0.5379999999999999,
+            "top4_rate": 0.537,
             "win_rate": 0.14400000000000002,
             "top_users": [
                 "Yunara",
@@ -254,14 +254,14 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.13,
+            "play_rate": 3.14,
             "avg_place": 4.36,
             "top4_rate": 0.526,
             "win_rate": 0.133,
             "top_users": [
                 "Teemo",
-                "Ahri",
                 "Karma",
+                "Ahri",
                 "Kayle",
                 "Morgana"
             ]
@@ -269,12 +269,12 @@
         {
             "name": "Gume do Infinito",
             "play_rate": 2.95,
-            "avg_place": 4.34,
+            "avg_place": 4.33,
             "top4_rate": 0.527,
             "win_rate": 0.14300000000000002,
             "top_users": [
                 "Yunara",
-                "Camille",
+                "Varus",
                 "Sivir",
                 "Xayah",
                 "Dragão Ancião"
@@ -290,8 +290,8 @@
                 "Hecarim",
                 "Sejuani",
                 "Maokai",
-                "Vi",
-                "Lillia"
+                "Lillia",
+                "Vi"
             ]
         },
         {
@@ -324,7 +324,7 @@
         },
         {
             "name": "Pistola Laminar Hextec",
-            "play_rate": 2.11,
+            "play_rate": 2.12,
             "avg_place": 4.19,
             "top4_rate": 0.561,
             "win_rate": 0.136,
@@ -340,14 +340,14 @@
             "name": "Efeito Vermelho",
             "play_rate": 2.06,
             "avg_place": 4.1,
-            "top4_rate": 0.574,
+            "top4_rate": 0.575,
             "win_rate": 0.153,
             "top_users": [
                 "Yunara",
                 "Ashe",
+                "Dragão Ancião",
                 "Morgana",
-                "Kog'Maw",
-                "Dragão Ancião"
+                "Kog'Maw"
             ]
         },
         {
@@ -369,7 +369,7 @@
             "play_rate": 2.01,
             "avg_place": 4.1,
             "top4_rate": 0.5710000000000001,
-            "win_rate": 0.159,
+            "win_rate": 0.158,
             "top_users": [
                 "Diana",
                 "Kennen",
@@ -387,11 +387,11 @@
             "top_users": [
                 "Ivern",
                 "Morgana",
-                "Kennen",
+                "Hecarim",
                 "Lillia",
-                "Hecarim"
+                "Kennen"
             ]
         }
     ],
-    "fetched_at": "2026-11-29T23:54:41-03:00"
+    "fetched_at": "2026-11-30T21:19:16-03:00"
 }
