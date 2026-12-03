@@ -1,7 +1,8 @@
 {
     "initialized_at": "2026-09-20T20:19:25-03:00",
-    "updated_at": "2026-12-02T13:53:23-03:00",
+    "updated_at": "2026-12-03T12:13:01-03:00",
     "items": [
+        "dunglas/frankenphp@v1.14.1",
         "livewire/livewire@v4.4.11",
         "laravel/framework@v13.45.0",
         "php/php-src@php-8.6.1RC1",
