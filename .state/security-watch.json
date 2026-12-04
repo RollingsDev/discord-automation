@@ -1,7 +1,8 @@
 {
     "initialized_at": "2026-09-21T14:12:59-03:00",
-    "updated_at": "2026-12-03T10:53:50-03:00",
+    "updated_at": "2026-12-04T16:55:10-03:00",
     "items": [
+        "GHSA-c25c-x5r7-2v5m",
         "GHSA-8h64-cpq2-9h2g",
         "GHSA-r925-mgvr-h9cc",
         "GHSA-f9x3-7vq9-cph6",
