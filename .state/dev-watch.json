@@ -1,7 +1,8 @@
 {
     "initialized_at": "2026-09-20T20:19:25-03:00",
-    "updated_at": "2026-12-06T17:48:10-03:00",
+    "updated_at": "2026-12-07T23:26:37-03:00",
     "items": [
+        "livewire/livewire@v4.4.12",
         "pestphp/pest@v5.4.0",
         "dunglas/frankenphp@v1.14.1",
         "livewire/livewire@v4.4.11",
