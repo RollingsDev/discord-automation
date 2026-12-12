@@ -7,10 +7,10 @@
     "comps": [
         {
             "name": "Guarda-costas Jax & Seraphine",
-            "play_rate": 0.37,
-            "avg_place": 4.17,
-            "top4_rate": 0.546,
-            "win_rate": 0.21100000000000002,
+            "play_rate": 0.39,
+            "avg_place": 4.16,
+            "top4_rate": 0.5479999999999999,
+            "win_rate": 0.212,
             "units": [
                 "Kennen",
                 "Jax",
@@ -46,10 +46,10 @@
         },
         {
             "name": "Pop Praiano Ashe & Annie",
-            "play_rate": 0.16,
+            "play_rate": 0.17,
             "avg_place": 4.23,
-            "top4_rate": 0.569,
-            "win_rate": 0.083,
+            "top4_rate": 0.57,
+            "win_rate": 0.08380000000000001,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -58,36 +58,36 @@
                 "Lulu",
                 "Syndra",
                 "Zac",
-                "Renekton"
+                "Braum"
             ],
             "unit_items": {
                 "Taric": [
-                    "Capa de Fogo Solar"
+                    "Juramento do Protetor"
+                ],
+                "Ziggs": [
+                    "Lâmina da Fúria de Guinsoo"
                 ],
                 "Annie": [
                     "Placa Gargolítica",
-                    "Stemmaguarda",
-                    "Semblante Espiritual"
+                    "Semblante Espiritual",
+                    "Stemmaguarda"
                 ],
                 "Ashe": [
                     "Gume do Infinito",
                     "Lâmina Mortal",
-                    "Fúria do Cráquem"
+                    "Último Sussurro"
                 ],
                 "Lulu": [
                     "Emblema de Pop Praiano",
                     "Lança de Shojin"
-                ],
-                "Zac": [
-                    "Proteção Imutável"
                 ]
             }
         },
         {
             "name": "Rock Aurora & Alistar",
-            "play_rate": 0.39,
+            "play_rate": 0.4,
             "avg_place": 4.26,
-            "top4_rate": 0.561,
+            "top4_rate": 0.562,
             "win_rate": 0.107,
             "units": [
                 "Bardo",
@@ -126,8 +126,8 @@
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.28,
             "avg_place": 4.29,
-            "top4_rate": 0.5429999999999999,
-            "win_rate": 0.12,
+            "top4_rate": 0.541,
+            "win_rate": 0.121,
             "units": [
                 "Kennen",
                 "Qiyana",
@@ -150,7 +150,7 @@
                 "Evelynn": [
                     "Lança de Shojin",
                     "Dente de Na'Shor",
-                    "Mangual do Guerreiro"
+                    "Mão da Justiça"
                 ],
                 "K'Sante": [
                     "Proteção Imutável"
@@ -165,10 +165,10 @@
         },
         {
             "name": "Colosso Vayne & Zac",
-            "play_rate": 0.75,
-            "avg_place": 4.31,
-            "top4_rate": 0.5529999999999999,
-            "win_rate": 0.0909,
+            "play_rate": 0.76,
+            "avg_place": 4.32,
+            "top4_rate": 0.55,
+            "win_rate": 0.0901,
             "units": [
                 "Olaf",
                 "Vayne",
@@ -208,18 +208,18 @@
             "top4_rate": 0.507,
             "win_rate": 0.124,
             "top_users": [
+                "Annie",
                 "Thresh",
                 "Gragas",
-                "Shyvana",
                 "Braum",
-                "Dr. Mundo"
+                "Shyvana"
             ]
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.71,
+            "play_rate": 3.72,
             "avg_place": 4.32,
-            "top4_rate": 0.53,
+            "top4_rate": 0.531,
             "win_rate": 0.152,
             "top_users": [
                 "Jax",
@@ -245,21 +245,21 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.55,
+            "play_rate": 3.54,
             "avg_place": 4.34,
-            "top4_rate": 0.529,
-            "win_rate": 0.135,
+            "top4_rate": 0.53,
+            "win_rate": 0.136,
             "top_users": [
                 "Evelynn",
-                "Locke",
                 "Seraphine",
+                "Locke",
                 "Vladimir",
-                "Kayle"
+                "Ahri"
             ]
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.13,
+            "play_rate": 3.12,
             "avg_place": 4.4,
             "top4_rate": 0.515,
             "win_rate": 0.134,
@@ -301,16 +301,16 @@
         },
         {
             "name": "Stemmaguarda",
-            "play_rate": 2.93,
+            "play_rate": 2.94,
             "avg_place": 4.28,
-            "top4_rate": 0.54,
+            "top4_rate": 0.541,
             "win_rate": 0.141,
             "top_users": [
                 "Nasus",
                 "Annie",
                 "Braum",
-                "Gragas",
-                "Amumu"
+                "Amumu",
+                "Gragas"
             ]
         },
         {
@@ -323,8 +323,8 @@
                 "Nasus",
                 "Gragas",
                 "Zac",
-                "Shyvana",
-                "Braum"
+                "Braum",
+                "Dr. Mundo"
             ]
         },
         {
@@ -332,13 +332,13 @@
             "play_rate": 2.73,
             "avg_place": 4.16,
             "top4_rate": 0.563,
-            "win_rate": 0.156,
+            "win_rate": 0.157,
             "top_users": [
                 "Seraphine",
                 "Vladimir",
                 "Mel",
                 "Alune",
-                "Yuumi"
+                "Bardo"
             ]
         },
         {
@@ -348,51 +348,51 @@
             "top4_rate": 0.525,
             "win_rate": 0.127,
             "top_users": [
-                "Graves",
                 "Jhin",
+                "Graves",
                 "Jinx",
                 "Draven",
-                "Vayne"
+                "Kai'Sa"
             ]
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.35,
-            "avg_place": 4.27,
-            "top4_rate": 0.541,
+            "play_rate": 2.34,
+            "avg_place": 4.28,
+            "top4_rate": 0.54,
             "win_rate": 0.136,
             "top_users": [
                 "Alune",
                 "Kai'Sa",
                 "Vladimir",
-                "Mel",
-                "Yuumi"
+                "Bardo",
+                "Mel"
             ]
         },
         {
             "name": "Sinal de Sterak",
             "play_rate": 2.32,
-            "avg_place": 4.1,
-            "top4_rate": 0.5770000000000001,
+            "avg_place": 4.11,
+            "top4_rate": 0.5760000000000001,
             "win_rate": 0.153,
             "top_users": [
                 "Pyke",
                 "Garen",
                 "Graves",
                 "Briar",
-                "Smeech"
+                "Lee Sin"
             ]
         },
         {
             "name": "Luvas do Ladrão",
-            "play_rate": 2.24,
+            "play_rate": 2.25,
             "avg_place": 3.97,
-            "top4_rate": 0.598,
+            "top4_rate": 0.597,
             "win_rate": 0.172,
             "top_users": [
                 "Yone",
-                "Nunu e Willump",
                 "Locke",
+                "Nunu e Willump",
                 "Leona",
                 "Lillia"
             ]
@@ -400,17 +400,17 @@
         {
             "name": "Juramento do Protetor",
             "play_rate": 2.12,
-            "avg_place": 4.17,
+            "avg_place": 4.16,
             "top4_rate": 0.568,
-            "win_rate": 0.14,
+            "win_rate": 0.141,
             "top_users": [
                 "Alistar",
-                "Zac",
                 "Braum",
                 "Yorick",
+                "Zac",
                 "Shyvana"
             ]
         }
     ],
-    "fetched_at": "2026-12-12T01:28:23-03:00"
+    "fetched_at": "2026-12-12T08:26:03-03:00"
 }
