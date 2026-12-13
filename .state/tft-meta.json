@@ -9,8 +9,8 @@
             "name": "Guarda-costas Jax & Seraphine",
             "play_rate": 0.42,
             "avg_place": 4.17,
-            "top4_rate": 0.546,
-            "win_rate": 0.212,
+            "top4_rate": 0.547,
+            "win_rate": 0.213,
             "units": [
                 "Kennen",
                 "Jax",
@@ -47,9 +47,9 @@
         {
             "name": "Pop Praiano Ashe & Annie",
             "play_rate": 0.18,
-            "avg_place": 4.22,
+            "avg_place": 4.23,
             "top4_rate": 0.57,
-            "win_rate": 0.08439999999999999,
+            "win_rate": 0.0839,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -58,7 +58,7 @@
                 "Lulu",
                 "Syndra",
                 "Zac",
-                "Gragas"
+                "Braum"
             ],
             "unit_items": {
                 "Taric": [
@@ -87,7 +87,7 @@
             "name": "Rock Aurora & Alistar",
             "play_rate": 0.4,
             "avg_place": 4.26,
-            "top4_rate": 0.563,
+            "top4_rate": 0.562,
             "win_rate": 0.109,
             "units": [
                 "Bardo",
@@ -106,7 +106,7 @@
                 "Alistar": [
                     "Juramento do Protetor",
                     "Semblante Espiritual",
-                    "Centelha Iônica"
+                    "Placa Gargolítica"
                 ],
                 "Aurora": [
                     "Lança de Shojin",
@@ -124,10 +124,10 @@
         },
         {
             "name": "K/DA Qiyana & Evelynn",
-            "play_rate": 0.28,
+            "play_rate": 0.29,
             "avg_place": 4.28,
             "top4_rate": 0.542,
-            "win_rate": 0.122,
+            "win_rate": 0.121,
             "units": [
                 "Kennen",
                 "Qiyana",
@@ -136,13 +136,13 @@
                 "K'Sante",
                 "Aurora",
                 "Graves",
-                "Yasuo"
+                "Samira"
             ],
             "unit_items": {
                 "Qiyana": [
-                    "Mão da Justiça",
                     "Limiar da Noite",
-                    "Lâmina Mortal"
+                    "Lâmina Mortal",
+                    "Último Sussurro"
                 ],
                 "Ekko": [
                     "Proteção Imutável"
@@ -167,8 +167,8 @@
             "name": "Colosso Vayne & Zac",
             "play_rate": 0.76,
             "avg_place": 4.33,
-            "top4_rate": 0.5489999999999999,
-            "win_rate": 0.09029999999999999,
+            "top4_rate": 0.5479999999999999,
+            "win_rate": 0.0901,
             "units": [
                 "Olaf",
                 "Taric",
@@ -185,8 +185,8 @@
                     "Sinal de Sterak"
                 ],
                 "Vayne": [
-                    "Gume do Infinito",
                     "Lâmina da Fúria de Guinsoo",
+                    "Gume do Infinito",
                     "Fúria do Cráquem"
                 ],
                 "Yorick": [
@@ -195,7 +195,7 @@
                 "Zac": [
                     "Proteção Imutável",
                     "Capa de Fogo Solar",
-                    "Armadura de Warmog"
+                    "Semblante Espiritual"
                 ]
             }
         }
@@ -412,5 +412,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-13T00:15:08-03:00"
+    "fetched_at": "2026-12-13T06:15:43-03:00"
 }
