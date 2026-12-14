@@ -7,10 +7,10 @@
     "comps": [
         {
             "name": "Guarda-costas Jax & Seraphine",
-            "play_rate": 0.45,
-            "avg_place": 4.17,
-            "top4_rate": 0.547,
-            "win_rate": 0.214,
+            "play_rate": 0.46,
+            "avg_place": 4.16,
+            "top4_rate": 0.5479999999999999,
+            "win_rate": 0.215,
             "units": [
                 "Kennen",
                 "Jax",
@@ -46,10 +46,10 @@
         },
         {
             "name": "Pop Praiano Ashe & Annie",
-            "play_rate": 0.19,
-            "avg_place": 4.21,
-            "top4_rate": 0.573,
-            "win_rate": 0.08310000000000001,
+            "play_rate": 0.2,
+            "avg_place": 4.22,
+            "top4_rate": 0.5720000000000001,
+            "win_rate": 0.0825,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -126,8 +126,8 @@
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.29,
             "avg_place": 4.27,
-            "top4_rate": 0.545,
-            "win_rate": 0.122,
+            "top4_rate": 0.546,
+            "win_rate": 0.12300000000000001,
             "units": [
                 "Kennen",
                 "Qiyana",
@@ -167,8 +167,8 @@
             "name": "Colosso Vayne & Zac",
             "play_rate": 0.76,
             "avg_place": 4.34,
-            "top4_rate": 0.547,
-            "win_rate": 0.0897,
+            "top4_rate": 0.546,
+            "win_rate": 0.0891,
             "units": [
                 "Olaf",
                 "Taric",
@@ -195,7 +195,7 @@
                 "Zac": [
                     "Proteção Imutável",
                     "Capa de Fogo Solar",
-                    "Armadura de Warmog"
+                    "Semblante Espiritual"
                 ]
             }
         }
@@ -205,7 +205,7 @@
             "name": "Placa Gargolítica",
             "play_rate": 5.65,
             "avg_place": 4.46,
-            "top4_rate": 0.507,
+            "top4_rate": 0.506,
             "win_rate": 0.12300000000000001,
             "top_users": [
                 "Annie",
@@ -248,7 +248,7 @@
             "play_rate": 3.52,
             "avg_place": 4.34,
             "top4_rate": 0.531,
-            "win_rate": 0.135,
+            "win_rate": 0.134,
             "top_users": [
                 "Evelynn",
                 "Seraphine",
@@ -262,7 +262,7 @@
             "play_rate": 3.12,
             "avg_place": 4.4,
             "top4_rate": 0.515,
-            "win_rate": 0.134,
+            "win_rate": 0.133,
             "top_users": [
                 "Viego",
                 "Draven",
@@ -275,7 +275,7 @@
             "name": "Lâmina da Fúria de Guinsoo",
             "play_rate": 3.08,
             "avg_place": 4.43,
-            "top4_rate": 0.514,
+            "top4_rate": 0.515,
             "win_rate": 0.11599999999999999,
             "top_users": [
                 "Kai'Sa",
@@ -288,7 +288,7 @@
         {
             "name": "Morellonomicon",
             "play_rate": 3.01,
-            "avg_place": 4.29,
+            "avg_place": 4.28,
             "top4_rate": 0.537,
             "win_rate": 0.149,
             "top_users": [
@@ -306,8 +306,8 @@
             "top4_rate": 0.542,
             "win_rate": 0.142,
             "top_users": [
-                "Nasus",
                 "Annie",
+                "Nasus",
                 "Braum",
                 "Amumu",
                 "Gragas"
@@ -323,22 +323,22 @@
                 "Nasus",
                 "Gragas",
                 "Braum",
-                "Zac",
-                "Dr. Mundo"
+                "Shyvana",
+                "Zac"
             ]
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.76,
+            "play_rate": 2.77,
             "avg_place": 4.15,
             "top4_rate": 0.5660000000000001,
-            "win_rate": 0.158,
+            "win_rate": 0.157,
             "top_users": [
                 "Seraphine",
                 "Vladimir",
                 "Bardo",
-                "Alune",
-                "Yuumi"
+                "Yuumi",
+                "Alune"
             ]
         },
         {
@@ -346,12 +346,12 @@
             "play_rate": 2.72,
             "avg_place": 4.37,
             "top4_rate": 0.523,
-            "win_rate": 0.126,
+            "win_rate": 0.127,
             "top_users": [
                 "Jhin",
                 "Draven",
-                "Jinx",
                 "Kai'Sa",
+                "Jinx",
                 "Graves"
             ]
         },
@@ -371,7 +371,7 @@
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.3,
+            "play_rate": 2.29,
             "avg_place": 4.12,
             "top4_rate": 0.574,
             "win_rate": 0.152,
@@ -402,15 +402,15 @@
             "play_rate": 2.13,
             "avg_place": 4.16,
             "top4_rate": 0.569,
-            "win_rate": 0.142,
+            "win_rate": 0.14300000000000002,
             "top_users": [
+                "Nasus",
                 "Alistar",
                 "Braum",
                 "Zac",
-                "K'Sante",
-                "Yorick"
+                "K'Sante"
             ]
         }
     ],
-    "fetched_at": "2026-12-13T23:37:48-03:00"
+    "fetched_at": "2026-12-14T06:39:17-03:00"
 }
