@@ -7,7 +7,7 @@
     "comps": [
         {
             "name": "Guarda-costas Jax & Seraphine",
-            "play_rate": 0.49,
+            "play_rate": 0.5,
             "avg_place": 4.16,
             "top4_rate": 0.5479999999999999,
             "win_rate": 0.21600000000000003,
@@ -46,10 +46,10 @@
         },
         {
             "name": "Pop Praiano Ashe & Annie",
-            "play_rate": 0.21,
-            "avg_place": 4.22,
-            "top4_rate": 0.5720000000000001,
-            "win_rate": 0.08109999999999999,
+            "play_rate": 0.22,
+            "avg_place": 4.21,
+            "top4_rate": 0.573,
+            "win_rate": 0.0819,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -86,8 +86,8 @@
         {
             "name": "Rock Aurora & Alistar",
             "play_rate": 0.41,
-            "avg_place": 4.23,
-            "top4_rate": 0.5660000000000001,
+            "avg_place": 4.24,
+            "top4_rate": 0.565,
             "win_rate": 0.11199999999999999,
             "units": [
                 "Bardo",
@@ -125,9 +125,9 @@
         {
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.29,
-            "avg_place": 4.27,
-            "top4_rate": 0.547,
-            "win_rate": 0.122,
+            "avg_place": 4.25,
+            "top4_rate": 0.55,
+            "win_rate": 0.12300000000000001,
             "units": [
                 "Kennen",
                 "Qiyana",
@@ -147,7 +147,7 @@
                 "Evelynn": [
                     "Lança de Shojin",
                     "Dente de Na'Shor",
-                    "Mão da Justiça"
+                    "Efeito Vermelho"
                 ],
                 "K'Sante": [
                     "Proteção Imutável"
@@ -159,16 +159,16 @@
                     "Proteção Imutável"
                 ],
                 "Graves": [
-                    "Efeito Vermelho"
+                    "Último Sussurro"
                 ]
             }
         },
         {
             "name": "Disparador Elusivo Draven & Kai'Sa",
-            "play_rate": 0.22,
+            "play_rate": 0.23,
             "avg_place": 4.28,
-            "top4_rate": 0.535,
-            "win_rate": 0.163,
+            "top4_rate": 0.534,
+            "win_rate": 0.162,
             "units": [
                 "Olaf",
                 "Illaoi",
@@ -186,8 +186,8 @@
                 ],
                 "Draven": [
                     "Gume do Infinito",
-                    "Mangual do Guerreiro",
-                    "Lâmina Mortal"
+                    "Lâmina Mortal",
+                    "Mangual do Guerreiro"
                 ],
                 "Kai'Sa": [
                     "Emblema de Illbeats",
@@ -204,7 +204,7 @@
         {
             "name": "Placa Gargolítica",
             "play_rate": 5.64,
-            "avg_place": 4.46,
+            "avg_place": 4.47,
             "top4_rate": 0.506,
             "win_rate": 0.12300000000000001,
             "top_users": [
@@ -217,9 +217,9 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.84,
+            "play_rate": 3.85,
             "avg_place": 4.32,
-            "top4_rate": 0.531,
+            "top4_rate": 0.532,
             "win_rate": 0.151,
             "top_users": [
                 "Jax",
@@ -233,12 +233,12 @@
             "name": "Semblante Espiritual",
             "play_rate": 3.65,
             "avg_place": 4.32,
-            "top4_rate": 0.532,
+            "top4_rate": 0.5329999999999999,
             "win_rate": 0.134,
             "top_users": [
                 "Nasus",
-                "Amumu",
                 "Thresh",
+                "Amumu",
                 "Braum",
                 "Dr. Mundo"
             ]
@@ -247,7 +247,7 @@
             "name": "Manopla Adornada",
             "play_rate": 3.53,
             "avg_place": 4.34,
-            "top4_rate": 0.531,
+            "top4_rate": 0.53,
             "win_rate": 0.134,
             "top_users": [
                 "Evelynn",
@@ -275,8 +275,8 @@
             "name": "Lâmina da Fúria de Guinsoo",
             "play_rate": 3.07,
             "avg_place": 4.43,
-            "top4_rate": 0.514,
-            "win_rate": 0.11599999999999999,
+            "top4_rate": 0.515,
+            "win_rate": 0.11699999999999999,
             "top_users": [
                 "Kai'Sa",
                 "Mordekaiser",
@@ -287,7 +287,7 @@
         },
         {
             "name": "Morellonomicon",
-            "play_rate": 3.03,
+            "play_rate": 3.04,
             "avg_place": 4.28,
             "top4_rate": 0.5379999999999999,
             "win_rate": 0.149,
@@ -315,7 +315,7 @@
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.81,
+            "play_rate": 2.82,
             "avg_place": 4.15,
             "top4_rate": 0.565,
             "win_rate": 0.157,
@@ -344,9 +344,9 @@
         {
             "name": "Último Sussurro",
             "play_rate": 2.71,
-            "avg_place": 4.38,
+            "avg_place": 4.37,
             "top4_rate": 0.523,
-            "win_rate": 0.126,
+            "win_rate": 0.127,
             "top_users": [
                 "Kai'Sa",
                 "Jhin",
@@ -357,23 +357,23 @@
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.29,
+            "play_rate": 2.28,
             "avg_place": 4.28,
             "top4_rate": 0.54,
-            "win_rate": 0.136,
+            "win_rate": 0.135,
             "top_users": [
                 "Kai'Sa",
                 "Alune",
                 "Bardo",
-                "Seraphine",
-                "Vladimir"
+                "Vladimir",
+                "Seraphine"
             ]
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.28,
+            "play_rate": 2.27,
             "avg_place": 4.12,
-            "top4_rate": 0.574,
+            "top4_rate": 0.573,
             "win_rate": 0.152,
             "top_users": [
                 "Briar",
@@ -402,15 +402,15 @@
             "play_rate": 2.14,
             "avg_place": 4.16,
             "top4_rate": 0.569,
-            "win_rate": 0.14300000000000002,
+            "win_rate": 0.142,
             "top_users": [
                 "Nasus",
                 "Alistar",
                 "Braum",
-                "Zac",
-                "K'Sante"
+                "K'Sante",
+                "Zac"
             ]
         }
     ],
-    "fetched_at": "2026-12-15T12:38:49-03:00"
+    "fetched_at": "2026-12-16T02:12:30-03:00"
 }
