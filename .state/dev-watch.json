@@ -1,7 +1,8 @@
 {
     "initialized_at": "2026-09-20T20:19:25-03:00",
-    "updated_at": "2026-12-15T12:30:33-03:00",
+    "updated_at": "2026-12-16T22:49:48-03:00",
     "items": [
+        "laravel/framework@v13.48.0",
         "laravel/framework@v13.47.0",
         "laravel/octane@v2.28.0",
         "livewire/livewire@v4.4.13",
