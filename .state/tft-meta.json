@@ -10,7 +10,7 @@
             "play_rate": 0.52,
             "avg_place": 4.17,
             "top4_rate": 0.5539999999999999,
-            "win_rate": 0.198,
+            "win_rate": 0.19699999999999998,
             "units": [
                 "Kennen",
                 "Jax",
@@ -26,9 +26,9 @@
                     "Manopla Adornada"
                 ],
                 "Jax": [
-                    "Auronúcleo",
-                    "Lança de Shojin Radiante",
-                    "Perdição de Lich"
+                    "Lança de Shojin",
+                    "Determinação Titânica",
+                    "Sedenta por Sangue"
                 ],
                 "Nasus": [
                     "Centelha Iônica",
@@ -48,8 +48,8 @@
             "name": "Pop Praiano Ashe & Annie",
             "play_rate": 0.26,
             "avg_place": 4.21,
-            "top4_rate": 0.57,
-            "win_rate": 0.0874,
+            "top4_rate": 0.5710000000000001,
+            "win_rate": 0.0873,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -86,9 +86,9 @@
         {
             "name": "Disparador Elusivo Draven & Kai'Sa",
             "play_rate": 0.37,
-            "avg_place": 4.24,
-            "top4_rate": 0.541,
-            "win_rate": 0.171,
+            "avg_place": 4.23,
+            "top4_rate": 0.542,
+            "win_rate": 0.172,
             "units": [
                 "Olaf",
                 "Illaoi",
@@ -127,7 +127,7 @@
             "play_rate": 0.59,
             "avg_place": 4.26,
             "top4_rate": 0.56,
-            "win_rate": 0.0987,
+            "win_rate": 0.0986,
             "units": [
                 "Olaf",
                 "Taric",
@@ -162,16 +162,16 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.66,
+            "play_rate": 5.67,
             "avg_place": 4.46,
             "top4_rate": 0.507,
             "win_rate": 0.124,
             "top_users": [
                 "Annie",
-                "Shyvana",
-                "Braum",
                 "Thresh",
-                "Nasus"
+                "Braum",
+                "Shyvana",
+                "Amumu"
             ]
         },
         {
@@ -211,14 +211,14 @@
             "top_users": [
                 "Seraphine",
                 "Locke",
-                "Vladimir",
                 "Evelynn",
-                "Ahri"
+                "Ahri",
+                "Vladimir"
             ]
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
-            "play_rate": 3.41,
+            "play_rate": 3.42,
             "avg_place": 4.44,
             "top4_rate": 0.51,
             "win_rate": 0.121,
@@ -234,7 +234,7 @@
             "name": "Gume do Infinito",
             "play_rate": 3.25,
             "avg_place": 4.4,
-            "top4_rate": 0.515,
+            "top4_rate": 0.516,
             "win_rate": 0.133,
             "top_users": [
                 "Draven",
@@ -246,7 +246,7 @@
         },
         {
             "name": "Morellonomicon",
-            "play_rate": 3.01,
+            "play_rate": 3,
             "avg_place": 4.28,
             "top4_rate": 0.5379999999999999,
             "win_rate": 0.146,
@@ -274,9 +274,9 @@
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.87,
-            "avg_place": 4.16,
-            "top4_rate": 0.563,
+            "play_rate": 2.88,
+            "avg_place": 4.17,
+            "top4_rate": 0.562,
             "win_rate": 0.153,
             "top_users": [
                 "Seraphine",
@@ -291,7 +291,7 @@
             "play_rate": 2.79,
             "avg_place": 4.21,
             "top4_rate": 0.555,
-            "win_rate": 0.145,
+            "win_rate": 0.146,
             "top_users": [
                 "Nasus",
                 "Braum",
@@ -316,16 +316,16 @@
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.26,
+            "play_rate": 2.27,
             "avg_place": 4.12,
-            "top4_rate": 0.5720000000000001,
-            "win_rate": 0.156,
+            "top4_rate": 0.5710000000000001,
+            "win_rate": 0.155,
             "top_users": [
+                "Lee Sin",
                 "Pyke",
                 "Garen",
-                "Lee Sin",
                 "Briar",
-                "Yone"
+                "Vi"
             ]
         },
         {
@@ -346,11 +346,11 @@
             "name": "Efeito Vermelho",
             "play_rate": 2.15,
             "avg_place": 4.25,
-            "top4_rate": 0.546,
+            "top4_rate": 0.545,
             "win_rate": 0.13699999999999998,
             "top_users": [
-                "Alune",
                 "Kai'Sa",
+                "Alune",
                 "Yuumi",
                 "Bardo",
                 "Seraphine"
@@ -371,5 +371,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-18T13:54:13-03:00"
+    "fetched_at": "2026-12-18T21:51:14-03:00"
 }
