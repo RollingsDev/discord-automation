@@ -165,30 +165,30 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.69,
+            "play_rate": 5.68,
             "avg_place": 4.45,
             "top4_rate": 0.508,
             "win_rate": 0.125,
             "top_users": [
                 "Annie",
                 "Braum",
-                "Shyvana",
                 "Thresh",
+                "Shyvana",
                 "Amumu"
             ]
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.84,
+            "play_rate": 3.83,
             "avg_place": 4.34,
             "top4_rate": 0.529,
             "win_rate": 0.146,
             "top_users": [
                 "Jax",
-                "Draven",
-                "Yuumi",
                 "Lulu",
-                "Ahri"
+                "Draven",
+                "Ahri",
+                "Yuumi"
             ]
         },
         {
@@ -201,78 +201,64 @@
                 "Nasus",
                 "Thresh",
                 "Braum",
-                "Shyvana",
-                "Amumu"
+                "Amumu",
+                "Shyvana"
             ]
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
-            "play_rate": 3.55,
+            "play_rate": 3.58,
             "avg_place": 4.45,
-            "top4_rate": 0.509,
+            "top4_rate": 0.51,
             "win_rate": 0.121,
             "top_users": [
                 "Kai'Sa",
                 "Jinx",
-                "Kayle",
+                "Mordekaiser",
                 "Jhin",
-                "Aphelios"
+                "Kayle"
             ]
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.41,
+            "play_rate": 3.4,
             "avg_place": 4.33,
-            "top4_rate": 0.531,
+            "top4_rate": 0.532,
             "win_rate": 0.136,
             "top_users": [
                 "Seraphine",
                 "Locke",
+                "Evelynn",
                 "Yuumi",
-                "Ahri",
                 "Kayle"
             ]
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.28,
-            "avg_place": 4.39,
-            "top4_rate": 0.518,
+            "play_rate": 3.3,
+            "avg_place": 4.4,
+            "top4_rate": 0.517,
             "win_rate": 0.133,
             "top_users": [
                 "Draven",
-                "Viego",
                 "Jhin",
                 "Jinx",
-                "Ashe"
+                "Ashe",
+                "Aphelios"
             ]
         },
         {
             "name": "Morellonomicon",
-            "play_rate": 2.98,
-            "avg_place": 4.28,
-            "top4_rate": 0.539,
-            "win_rate": 0.146,
+            "play_rate": 2.97,
+            "avg_place": 4.29,
+            "top4_rate": 0.5379999999999999,
+            "win_rate": 0.145,
             "top_users": [
                 "Seraphine",
                 "Yuumi",
+                "Bardo",
                 "Alune",
-                "Bardo",
-                "Mel"
-            ]
-        },
-        {
-            "name": "Cajado do Vazio",
-            "play_rate": 2.91,
-            "avg_place": 4.17,
-            "top4_rate": 0.56,
-            "win_rate": 0.152,
-            "top_users": [
-                "Seraphine",
-                "Yuumi",
-                "Bardo",
-                "Mel",
-                "Alune"
+                "Vladimir"
             ]
         },
         {
@@ -287,6 +273,20 @@
                 "Braum",
                 "Amumu",
                 "Thresh"
+            ]
+        },
+        {
+            "name": "Cajado do Vazio",
+            "play_rate": 2.9,
+            "avg_place": 4.18,
+            "top4_rate": 0.56,
+            "win_rate": 0.152,
+            "top_users": [
+                "Seraphine",
+                "Bardo",
+                "Yuumi",
+                "Mel",
+                "Alune"
             ]
         },
         {
@@ -305,74 +305,74 @@
         },
         {
             "name": "Armadura de Warmog",
-            "play_rate": 2.75,
+            "play_rate": 2.74,
             "avg_place": 4.21,
             "top4_rate": 0.556,
-            "win_rate": 0.147,
+            "win_rate": 0.146,
             "top_users": [
                 "Braum",
                 "Nasus",
-                "Gragas",
-                "Shyvana",
-                "Zac"
+                "Dr. Mundo",
+                "Zac",
+                "Shyvana"
             ]
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.31,
+            "play_rate": 2.3,
             "avg_place": 4.13,
             "top4_rate": 0.57,
             "win_rate": 0.154,
             "top_users": [
                 "Garen",
-                "Yone",
+                "Pyke",
+                "Lee Sin",
                 "Briar",
-                "Graves",
-                "Yasuo"
+                "Yone"
             ]
         },
         {
             "name": "Luvas do Ladrão",
             "play_rate": 2.23,
             "avg_place": 3.96,
-            "top4_rate": 0.6,
+            "top4_rate": 0.599,
             "win_rate": 0.174,
             "top_users": [
                 "Yone",
-                "Kennen",
                 "Locke",
-                "Graves",
+                "Vi",
+                "Nunu e Willump",
                 "Lillia"
             ]
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.12,
+            "play_rate": 2.11,
             "avg_place": 4.24,
-            "top4_rate": 0.547,
+            "top4_rate": 0.5479999999999999,
             "win_rate": 0.139,
             "top_users": [
-                "Alune",
                 "Kai'Sa",
+                "Alune",
                 "Bardo",
                 "Yuumi",
-                "Mel"
+                "Seraphine"
             ]
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.09,
+            "play_rate": 2.1,
             "avg_place": 4.15,
-            "top4_rate": 0.57,
+            "top4_rate": 0.569,
             "win_rate": 0.14800000000000002,
             "top_users": [
                 "Braum",
-                "Nasus",
                 "Alistar",
                 "Swain",
-                "K'Sante"
+                "Zac",
+                "Shyvana"
             ]
         }
     ],
-    "fetched_at": "2026-12-19T20:58:27-03:00"
+    "fetched_at": "2026-12-20T13:17:44-03:00"
 }
