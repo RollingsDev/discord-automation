@@ -7,10 +7,10 @@
     "comps": [
         {
             "name": "Rock Draven & Kai'Sa",
-            "play_rate": 0.43,
-            "avg_place": 4.22,
-            "top4_rate": 0.542,
-            "win_rate": 0.17,
+            "play_rate": 0.44,
+            "avg_place": 4.21,
+            "top4_rate": 0.545,
+            "win_rate": 0.172,
             "units": [
                 "Olaf",
                 "Illaoi",
@@ -45,11 +45,47 @@
             }
         },
         {
-            "name": "Pop Praiano Ashe & Annie",
-            "play_rate": 0.23,
+            "name": "Colosso Vayne & Zac",
+            "play_rate": 0.55,
             "avg_place": 4.28,
-            "top4_rate": 0.5589999999999999,
-            "win_rate": 0.0815,
+            "top4_rate": 0.5579999999999999,
+            "win_rate": 0.0958,
+            "units": [
+                "Olaf",
+                "Vayne",
+                "Yorick",
+                "Gnar",
+                "Taric",
+                "Graves",
+                "Zac",
+                "Pyke"
+            ],
+            "unit_items": {
+                "Vayne": [
+                    "Lâmina da Fúria de Guinsoo",
+                    "Fúria do Cráquem",
+                    "Mata-Gigantes"
+                ],
+                "Yorick": [
+                    "Proteção Imutável"
+                ],
+                "Graves": [
+                    "Último Sussurro",
+                    "Sinal de Sterak"
+                ],
+                "Zac": [
+                    "Proteção Imutável",
+                    "Capa de Fogo Solar",
+                    "Placa Gargolítica"
+                ]
+            }
+        },
+        {
+            "name": "Pop Praiano Ashe & Annie",
+            "play_rate": 0.22,
+            "avg_place": 4.28,
+            "top4_rate": 0.5579999999999999,
+            "win_rate": 0.0809,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -62,7 +98,10 @@
             ],
             "unit_items": {
                 "Taric": [
-                    "Capa de Fogo Solar"
+                    "Elmo Adaptativo"
+                ],
+                "Ziggs": [
+                    "Lâmina da Fúria de Guinsoo"
                 ],
                 "Annie": [
                     "Placa Gargolítica",
@@ -77,87 +116,45 @@
                 "Lulu": [
                     "Emblema de Pop Praiano",
                     "Lança de Shojin"
-                ],
-                "Zac": [
-                    "Proteção Imutável"
                 ]
             }
         },
         {
-            "name": "Colosso Vayne & Zac",
-            "play_rate": 0.57,
-            "avg_place": 4.29,
-            "top4_rate": 0.555,
-            "win_rate": 0.09449999999999999,
+            "name": "Rock Aurora & Alistar",
+            "play_rate": 0.25,
+            "avg_place": 4.31,
+            "top4_rate": 0.5529999999999999,
+            "win_rate": 0.106,
             "units": [
-                "Olaf",
-                "Vayne",
-                "Yorick",
-                "Gnar",
-                "Taric",
-                "Graves",
-                "Zac",
+                "Bardo",
+                "Galio",
+                "Swain",
+                "Alistar",
+                "Aurora",
+                "Locke",
+                "Mel",
                 "Pyke"
             ],
             "unit_items": {
-                "Vayne": [
-                    "Último Sussurro",
-                    "Lâmina da Fúria de Guinsoo",
-                    "Gume do Infinito"
+                "Bardo": [
+                    "Morellonomicon"
                 ],
-                "Yorick": [
-                    "Proteção Imutável"
-                ],
-                "Graves": [
-                    "Último Sussurro",
-                    "Sinal de Sterak"
-                ],
-                "Zac": [
-                    "Proteção Imutável",
-                    "Capa de Fogo Solar",
+                "Alistar": [
+                    "Juramento do Protetor",
+                    "Semblante Espiritual",
                     "Placa Gargolítica"
                 ],
-                "Pyke": [
-                    "Sinal de Sterak"
-                ]
-            }
-        },
-        {
-            "name": "Guarda-costas Jax & Seraphine",
-            "play_rate": 0.48,
-            "avg_place": 4.3,
-            "top4_rate": 0.532,
-            "win_rate": 0.18100000000000002,
-            "units": [
-                "Kennen",
-                "Lillia",
-                "Jax",
-                "Nasus",
-                "Seraphine",
-                "K'Sante",
-                "Vi",
-                "Leona"
-            ],
-            "unit_items": {
-                "Kennen": [
+                "Aurora": [
+                    "Manopla Adornada",
+                    "Mangual do Guerreiro",
+                    "Dente de Na'Shor"
+                ],
+                "Locke": [
+                    "Centelha Iônica",
                     "Manopla Adornada"
                 ],
-                "Jax": [
-                    "Lança de Shojin",
-                    "Determinação Titânica",
-                    "Sedenta por Sangue"
-                ],
-                "Nasus": [
-                    "Centelha Iônica",
-                    "Determinação Titânica"
-                ],
-                "Seraphine": [
-                    "Cajado do Vazio",
-                    "Morellonomicon",
-                    "Lança de Shojin"
-                ],
-                "Vi": [
-                    "Emblema de Guarda-costas"
+                "Mel": [
+                    "Cajado do Vazio"
                 ]
             }
         }
@@ -181,14 +178,14 @@
             "name": "Lança de Shojin",
             "play_rate": 3.83,
             "avg_place": 4.34,
-            "top4_rate": 0.529,
+            "top4_rate": 0.528,
             "win_rate": 0.146,
             "top_users": [
                 "Jax",
                 "Lulu",
                 "Draven",
                 "Ahri",
-                "Yuumi"
+                "Seraphine"
             ]
         },
         {
@@ -196,25 +193,25 @@
             "play_rate": 3.71,
             "avg_place": 4.33,
             "top4_rate": 0.531,
-            "win_rate": 0.133,
+            "win_rate": 0.134,
             "top_users": [
                 "Nasus",
                 "Thresh",
-                "Braum",
                 "Amumu",
+                "Braum",
                 "Shyvana"
             ]
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
             "play_rate": 3.58,
-            "avg_place": 4.45,
+            "avg_place": 4.44,
             "top4_rate": 0.51,
             "win_rate": 0.121,
             "top_users": [
                 "Kai'Sa",
-                "Jinx",
                 "Mordekaiser",
+                "Jinx",
                 "Jhin",
                 "Kayle"
             ]
@@ -227,16 +224,16 @@
             "win_rate": 0.136,
             "top_users": [
                 "Seraphine",
-                "Locke",
                 "Evelynn",
+                "Locke",
                 "Yuumi",
-                "Kayle"
+                "Ahri"
             ]
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.3,
-            "avg_place": 4.4,
+            "play_rate": 3.31,
+            "avg_place": 4.39,
             "top4_rate": 0.517,
             "win_rate": 0.133,
             "top_users": [
@@ -258,14 +255,14 @@
                 "Yuumi",
                 "Bardo",
                 "Alune",
-                "Vladimir"
+                "Rakan"
             ]
         },
         {
             "name": "Stemmaguarda",
             "play_rate": 2.91,
             "avg_place": 4.27,
-            "top4_rate": 0.5429999999999999,
+            "top4_rate": 0.544,
             "win_rate": 0.141,
             "top_users": [
                 "Annie",
@@ -286,7 +283,7 @@
                 "Bardo",
                 "Yuumi",
                 "Mel",
-                "Alune"
+                "Vladimir"
             ]
         },
         {
@@ -307,7 +304,7 @@
             "name": "Armadura de Warmog",
             "play_rate": 2.74,
             "avg_place": 4.21,
-            "top4_rate": 0.556,
+            "top4_rate": 0.555,
             "win_rate": 0.146,
             "top_users": [
                 "Braum",
@@ -324,11 +321,11 @@
             "top4_rate": 0.57,
             "win_rate": 0.154,
             "top_users": [
-                "Garen",
-                "Pyke",
                 "Lee Sin",
                 "Briar",
-                "Yone"
+                "Garen",
+                "Pyke",
+                "Vi"
             ]
         },
         {
@@ -342,29 +339,15 @@
                 "Locke",
                 "Vi",
                 "Nunu e Willump",
-                "Lillia"
-            ]
-        },
-        {
-            "name": "Efeito Vermelho",
-            "play_rate": 2.11,
-            "avg_place": 4.24,
-            "top4_rate": 0.5479999999999999,
-            "win_rate": 0.139,
-            "top_users": [
-                "Kai'Sa",
-                "Alune",
-                "Bardo",
-                "Yuumi",
-                "Seraphine"
+                "Leona"
             ]
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.1,
+            "play_rate": 2.11,
             "avg_place": 4.15,
             "top4_rate": 0.569,
-            "win_rate": 0.14800000000000002,
+            "win_rate": 0.147,
             "top_users": [
                 "Braum",
                 "Alistar",
@@ -372,7 +355,21 @@
                 "Zac",
                 "Shyvana"
             ]
+        },
+        {
+            "name": "Efeito Vermelho",
+            "play_rate": 2.11,
+            "avg_place": 4.24,
+            "top4_rate": 0.547,
+            "win_rate": 0.139,
+            "top_users": [
+                "Kai'Sa",
+                "Bardo",
+                "Alune",
+                "Yuumi",
+                "Seraphine"
+            ]
         }
     ],
-    "fetched_at": "2026-12-20T13:17:44-03:00"
+    "fetched_at": "2026-12-20T21:39:47-03:00"
 }
