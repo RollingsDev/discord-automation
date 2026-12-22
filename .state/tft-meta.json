@@ -46,10 +46,10 @@
         },
         {
             "name": "Colosso Vayne & Zac",
-            "play_rate": 0.55,
+            "play_rate": 0.54,
             "avg_place": 4.27,
-            "top4_rate": 0.56,
-            "win_rate": 0.0971,
+            "top4_rate": 0.5589999999999999,
+            "win_rate": 0.0973,
             "units": [
                 "Olaf",
                 "Vayne",
@@ -85,7 +85,7 @@
             "play_rate": 0.22,
             "avg_place": 4.29,
             "top4_rate": 0.557,
-            "win_rate": 0.07980000000000001,
+            "win_rate": 0.0799,
             "units": [
                 "Taric",
                 "Ziggs",
@@ -109,8 +109,8 @@
                     "Stemmaguarda"
                 ],
                 "Ashe": [
-                    "Gume do Infinito",
                     "Lâmina Mortal",
+                    "Gume do Infinito",
                     "Fúria do Cráquem"
                 ],
                 "Lulu": [
@@ -122,9 +122,9 @@
         {
             "name": "Pentakill Kayle & Yorick",
             "play_rate": 0.35,
-            "avg_place": 4.3,
-            "top4_rate": 0.5529999999999999,
-            "win_rate": 0.0784,
+            "avg_place": 4.29,
+            "top4_rate": 0.5539999999999999,
+            "win_rate": 0.0789,
             "units": [
                 "Olaf",
                 "Bardo",
@@ -146,8 +146,8 @@
                 ],
                 "Yorick": [
                     "Placa Gargolítica",
-                    "Centelha Iônica",
-                    "Juramento do Protetor"
+                    "Juramento do Protetor",
+                    "Centelha Iônica"
                 ],
                 "Mel": [
                     "Cajado do Vazio",
@@ -159,21 +159,21 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.66,
+            "play_rate": 5.64,
             "avg_place": 4.45,
             "top4_rate": 0.509,
             "win_rate": 0.125,
             "top_users": [
                 "Annie",
-                "Braum",
                 "Thresh",
+                "Braum",
                 "Shyvana",
                 "Amumu"
             ]
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.81,
+            "play_rate": 3.8,
             "avg_place": 4.34,
             "top4_rate": 0.529,
             "win_rate": 0.145,
@@ -193,8 +193,8 @@
             "win_rate": 0.133,
             "top_users": [
                 "Thresh",
-                "Nasus",
                 "Amumu",
+                "Nasus",
                 "Braum",
                 "Shyvana"
             ]
@@ -215,21 +215,21 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.37,
-            "avg_place": 4.33,
-            "top4_rate": 0.532,
+            "play_rate": 3.35,
+            "avg_place": 4.32,
+            "top4_rate": 0.5329999999999999,
             "win_rate": 0.136,
             "top_users": [
                 "Seraphine",
                 "Evelynn",
+                "Kayle",
                 "Locke",
-                "Ahri",
-                "Kayle"
+                "Ahri"
             ]
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.34,
+            "play_rate": 3.35,
             "avg_place": 4.39,
             "top4_rate": 0.517,
             "win_rate": 0.133,
@@ -246,18 +246,18 @@
             "play_rate": 2.98,
             "avg_place": 4.28,
             "top4_rate": 0.5379999999999999,
-            "win_rate": 0.145,
+            "win_rate": 0.14400000000000002,
             "top_users": [
                 "Seraphine",
                 "Yuumi",
-                "Bardo",
                 "Rakan",
-                "Alune"
+                "Bardo",
+                "Gwen"
             ]
         },
         {
             "name": "Stemmaguarda",
-            "play_rate": 2.9,
+            "play_rate": 2.89,
             "avg_place": 4.26,
             "top4_rate": 0.544,
             "win_rate": 0.142,
@@ -266,21 +266,21 @@
                 "Nasus",
                 "Braum",
                 "Amumu",
-                "Shyvana"
+                "Thresh"
             ]
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.88,
-            "avg_place": 4.18,
-            "top4_rate": 0.56,
+            "play_rate": 2.86,
+            "avg_place": 4.17,
+            "top4_rate": 0.561,
             "win_rate": 0.152,
             "top_users": [
                 "Seraphine",
                 "Bardo",
                 "Yuumi",
-                "Vladimir",
-                "Alune"
+                "Rakan",
+                "Vladimir"
             ]
         },
         {
@@ -294,7 +294,7 @@
                 "Draven",
                 "Jhin",
                 "Jinx",
-                "Xayah"
+                "Ashe"
             ]
         },
         {
@@ -313,16 +313,16 @@
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.28,
+            "play_rate": 2.27,
             "avg_place": 4.13,
             "top4_rate": 0.5710000000000001,
             "win_rate": 0.154,
             "top_users": [
-                "Briar",
                 "Lee Sin",
                 "Garen",
                 "Pyke",
-                "Yone"
+                "Yone",
+                "Vi"
             ]
         },
         {
@@ -335,22 +335,22 @@
                 "Yone",
                 "Locke",
                 "Leona",
-                "Nunu e Willump",
-                "Vi"
+                "Vi",
+                "Pyke"
             ]
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.13,
+            "play_rate": 2.14,
             "avg_place": 4.16,
             "top4_rate": 0.568,
             "win_rate": 0.147,
             "top_users": [
                 "Braum",
                 "Alistar",
-                "Swain",
                 "Zac",
-                "Shyvana"
+                "Shyvana",
+                "Swain"
             ]
         },
         {
@@ -368,5 +368,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-21T23:50:05-03:00"
+    "fetched_at": "2026-12-22T15:13:54-03:00"
 }
