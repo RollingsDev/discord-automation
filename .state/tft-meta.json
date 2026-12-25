@@ -7,19 +7,19 @@
     "comps": [
         {
             "name": "K/DA Qiyana & Evelynn",
-            "play_rate": 0.38,
+            "play_rate": 0.39,
             "avg_place": 4.12,
             "top4_rate": 0.578,
             "win_rate": 0.135,
             "units": [
                 "Kennen",
                 "Qiyana",
+                "Samira",
                 "Ekko",
                 "Evelynn",
                 "Aurora",
-                "Samira",
-                "K'Sante",
-                "Graves"
+                "Graves",
+                "K'Sante"
             ],
             "unit_items": {
                 "Qiyana": [
@@ -38,17 +38,17 @@
                 "Aurora": [
                     "Efeito Vermelho"
                 ],
-                "K'Sante": [
-                    "Proteção Imutável"
-                ],
                 "Graves": [
                     "Mão da Justiça"
+                ],
+                "K'Sante": [
+                    "Proteção Imutável"
                 ]
             }
         },
         {
             "name": "Rock Draven & Kai'Sa",
-            "play_rate": 0.47,
+            "play_rate": 0.48,
             "avg_place": 4.15,
             "top4_rate": 0.555,
             "win_rate": 0.175,
@@ -88,9 +88,9 @@
         {
             "name": "Gu Feng Xayah & Wukong",
             "play_rate": 0.17,
-            "avg_place": 4.19,
-            "top4_rate": 0.5429999999999999,
-            "win_rate": 0.179,
+            "avg_place": 4.18,
+            "top4_rate": 0.544,
+            "win_rate": 0.17800000000000002,
             "units": [
                 "Leona",
                 "Wukong",
@@ -110,14 +110,14 @@
                 "Xayah": [
                     "Gume do Infinito",
                     "Último Sussurro",
-                    "Mangual do Guerreiro"
+                    "Mata-Gigantes"
                 ],
                 "Lee Sin": [
                     "Sedenta por Sangue",
                     "Limiar da Noite"
                 ],
-                "Dr. Mundo": [
-                    "Armadura de Warmog"
+                "Rell": [
+                    "Placa Gargolítica"
                 ]
             }
         },
@@ -126,16 +126,16 @@
             "play_rate": 0.52,
             "avg_place": 4.26,
             "top4_rate": 0.562,
-            "win_rate": 0.0978,
+            "win_rate": 0.098,
             "units": [
                 "Olaf",
                 "Vayne",
                 "Yorick",
-                "Gnar",
                 "Taric",
                 "Graves",
                 "Zac",
-                "Pyke"
+                "Pyke",
+                "Twisted Fate"
             ],
             "unit_items": {
                 "Vayne": [
@@ -143,12 +143,9 @@
                     "Gume do Infinito",
                     "Lâmina da Fúria de Guinsoo"
                 ],
-                "Yorick": [
-                    "Proteção Imutável"
-                ],
                 "Graves": [
-                    "Sinal de Sterak",
-                    "Lâmina Mortal"
+                    "Gume do Infinito",
+                    "Sinal de Sterak"
                 ],
                 "Zac": [
                     "Proteção Imutável",
@@ -162,7 +159,7 @@
             "play_rate": 0.34,
             "avg_place": 4.27,
             "top4_rate": 0.56,
-            "win_rate": 0.07980000000000001,
+            "win_rate": 0.0799,
             "units": [
                 "Olaf",
                 "Bardo",
@@ -189,7 +186,7 @@
                 "Yorick": [
                     "Placa Gargolítica",
                     "Centelha Iônica",
-                    "Semblante Espiritual"
+                    "Juramento do Protetor"
                 ]
             }
         }
@@ -197,15 +194,15 @@
     "items": [
         {
             "name": "Placa Gargolítica",
-            "play_rate": 5.62,
+            "play_rate": 5.61,
             "avg_place": 4.45,
             "top4_rate": 0.509,
             "win_rate": 0.125,
             "top_users": [
                 "Annie",
                 "Thresh",
-                "Braum",
                 "Shyvana",
+                "Braum",
                 "Amumu"
             ]
         },
@@ -228,7 +225,7 @@
             "play_rate": 3.71,
             "avg_place": 4.33,
             "top4_rate": 0.532,
-            "win_rate": 0.134,
+            "win_rate": 0.133,
             "top_users": [
                 "Thresh",
                 "Amumu",
@@ -239,7 +236,7 @@
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
-            "play_rate": 3.62,
+            "play_rate": 3.63,
             "avg_place": 4.44,
             "top4_rate": 0.51,
             "win_rate": 0.121,
@@ -255,7 +252,7 @@
             "name": "Gume do Infinito",
             "play_rate": 3.38,
             "avg_place": 4.39,
-            "top4_rate": 0.516,
+            "top4_rate": 0.517,
             "win_rate": 0.133,
             "top_users": [
                 "Jhin",
@@ -274,8 +271,8 @@
             "top_users": [
                 "Seraphine",
                 "Evelynn",
-                "Kayle",
                 "Ahri",
+                "Kayle",
                 "Nidalee"
             ]
         },
@@ -283,8 +280,8 @@
             "name": "Morellonomicon",
             "play_rate": 2.96,
             "avg_place": 4.28,
-            "top4_rate": 0.539,
-            "win_rate": 0.14400000000000002,
+            "top4_rate": 0.54,
+            "win_rate": 0.145,
             "top_users": [
                 "Seraphine",
                 "Rakan",
@@ -317,14 +314,14 @@
                 "Seraphine",
                 "Bardo",
                 "Yuumi",
-                "Vladimir",
-                "Rakan"
+                "Rakan",
+                "Vladimir"
             ]
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.75,
-            "avg_place": 4.33,
+            "play_rate": 2.74,
+            "avg_place": 4.32,
             "top4_rate": 0.531,
             "win_rate": 0.133,
             "top_users": [
@@ -343,10 +340,10 @@
             "win_rate": 0.146,
             "top_users": [
                 "Braum",
-                "Nasus",
                 "Dr. Mundo",
-                "Amumu",
-                "Thresh"
+                "Nasus",
+                "Thresh",
+                "Amumu"
             ]
         },
         {
@@ -354,27 +351,27 @@
             "play_rate": 2.24,
             "avg_place": 4.13,
             "top4_rate": 0.5710000000000001,
-            "win_rate": 0.154,
+            "win_rate": 0.155,
             "top_users": [
                 "Lee Sin",
                 "Garen",
                 "Yone",
                 "Pyke",
-                "Vi"
+                "Yasuo"
             ]
         },
         {
             "name": "Luvas do Ladrão",
-            "play_rate": 2.22,
+            "play_rate": 2.23,
             "avg_place": 3.96,
-            "top4_rate": 0.599,
+            "top4_rate": 0.598,
             "win_rate": 0.174,
             "top_users": [
                 "Yone",
                 "Locke",
                 "Vi",
                 "Leona",
-                "Pyke"
+                "K'Sante"
             ]
         },
         {
@@ -393,7 +390,7 @@
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.08,
+            "play_rate": 2.07,
             "avg_place": 4.24,
             "top4_rate": 0.547,
             "win_rate": 0.139,
@@ -406,5 +403,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-24T22:41:40-03:00"
+    "fetched_at": "2026-12-25T14:55:06-03:00"
 }
