@@ -9,8 +9,8 @@
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.39,
             "avg_place": 4.12,
-            "top4_rate": 0.578,
-            "win_rate": 0.135,
+            "top4_rate": 0.579,
+            "win_rate": 0.136,
             "units": [
                 "Kennen",
                 "Qiyana",
@@ -51,7 +51,7 @@
             "play_rate": 0.48,
             "avg_place": 4.15,
             "top4_rate": 0.555,
-            "win_rate": 0.175,
+            "win_rate": 0.174,
             "units": [
                 "Olaf",
                 "Illaoi",
@@ -70,7 +70,7 @@
                 "Draven": [
                     "Último Sussurro",
                     "Gume do Infinito",
-                    "Mangual do Guerreiro"
+                    "Lâmina Mortal"
                 ],
                 "Kai'Sa": [
                     "Último Sussurro",
@@ -88,9 +88,9 @@
         {
             "name": "Gu Feng Xayah & Wukong",
             "play_rate": 0.17,
-            "avg_place": 4.18,
-            "top4_rate": 0.544,
-            "win_rate": 0.17800000000000002,
+            "avg_place": 4.17,
+            "top4_rate": 0.546,
+            "win_rate": 0.179,
             "units": [
                 "Leona",
                 "Wukong",
@@ -125,7 +125,7 @@
             "name": "Colosso Vayne & Zac",
             "play_rate": 0.52,
             "avg_place": 4.26,
-            "top4_rate": 0.562,
+            "top4_rate": 0.561,
             "win_rate": 0.098,
             "units": [
                 "Olaf",
@@ -142,6 +142,9 @@
                     "Último Sussurro",
                     "Gume do Infinito",
                     "Lâmina da Fúria de Guinsoo"
+                ],
+                "Yorick": [
+                    "Proteção Imutável"
                 ],
                 "Graves": [
                     "Gume do Infinito",
@@ -184,9 +187,9 @@
                     "Emblema de Acelerado"
                 ],
                 "Yorick": [
-                    "Placa Gargolítica",
                     "Centelha Iônica",
-                    "Juramento do Protetor"
+                    "Placa Gargolítica",
+                    "Semblante Espiritual"
                 ]
             }
         }
@@ -222,7 +225,7 @@
         },
         {
             "name": "Semblante Espiritual",
-            "play_rate": 3.71,
+            "play_rate": 3.72,
             "avg_place": 4.33,
             "top4_rate": 0.532,
             "win_rate": 0.133,
@@ -273,7 +276,7 @@
                 "Evelynn",
                 "Ahri",
                 "Kayle",
-                "Nidalee"
+                "Malzahar"
             ]
         },
         {
@@ -308,7 +311,7 @@
             "name": "Cajado do Vazio",
             "play_rate": 2.83,
             "avg_place": 4.17,
-            "top4_rate": 0.562,
+            "top4_rate": 0.561,
             "win_rate": 0.152,
             "top_users": [
                 "Seraphine",
@@ -320,7 +323,7 @@
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.74,
+            "play_rate": 2.73,
             "avg_place": 4.32,
             "top4_rate": 0.531,
             "win_rate": 0.133,
@@ -334,16 +337,16 @@
         },
         {
             "name": "Armadura de Warmog",
-            "play_rate": 2.71,
+            "play_rate": 2.7,
             "avg_place": 4.21,
             "top4_rate": 0.555,
             "win_rate": 0.146,
             "top_users": [
                 "Braum",
-                "Dr. Mundo",
-                "Nasus",
+                "Amumu",
                 "Thresh",
-                "Amumu"
+                "Dr. Mundo",
+                "Nasus"
             ]
         },
         {
@@ -355,8 +358,8 @@
             "top_users": [
                 "Lee Sin",
                 "Garen",
-                "Yone",
                 "Pyke",
+                "Yone",
                 "Yasuo"
             ]
         },
@@ -364,14 +367,14 @@
             "name": "Luvas do Ladrão",
             "play_rate": 2.23,
             "avg_place": 3.96,
-            "top4_rate": 0.598,
+            "top4_rate": 0.599,
             "win_rate": 0.174,
             "top_users": [
                 "Yone",
                 "Locke",
                 "Vi",
                 "Leona",
-                "K'Sante"
+                "Nunu e Willump"
             ]
         },
         {
@@ -403,5 +406,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-25T14:55:06-03:00"
+    "fetched_at": "2026-12-25T22:37:19-03:00"
 }
