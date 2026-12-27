@@ -202,7 +202,7 @@
             "name": "Placa Gargolítica",
             "play_rate": 5.6,
             "avg_place": 4.45,
-            "top4_rate": 0.508,
+            "top4_rate": 0.509,
             "win_rate": 0.125,
             "top_users": [
                 "Annie",
@@ -223,7 +223,7 @@
                 "Draven",
                 "Ahri",
                 "Seraphine",
-                "Vladimir"
+                "Senna"
             ]
         },
         {
@@ -235,9 +235,9 @@
             "top_users": [
                 "Thresh",
                 "Amumu",
-                "Nasus",
                 "Braum",
-                "Shyvana"
+                "Shyvana",
+                "Nasus"
             ]
         },
         {
@@ -278,21 +278,21 @@
                 "Seraphine",
                 "Evelynn",
                 "Ahri",
-                "Kayle",
-                "Malzahar"
+                "Malzahar",
+                "Kayle"
             ]
         },
         {
             "name": "Morellonomicon",
             "play_rate": 2.95,
-            "avg_place": 4.28,
+            "avg_place": 4.27,
             "top4_rate": 0.54,
             "win_rate": 0.145,
             "top_users": [
                 "Seraphine",
                 "Rakan",
-                "Yuumi",
                 "Bardo",
+                "Yuumi",
                 "Gwen"
             ]
         },
@@ -315,18 +315,18 @@
             "play_rate": 2.82,
             "avg_place": 4.17,
             "top4_rate": 0.561,
-            "win_rate": 0.152,
+            "win_rate": 0.151,
             "top_users": [
                 "Seraphine",
-                "Rakan",
                 "Bardo",
+                "Rakan",
                 "Yuumi",
                 "Vladimir"
             ]
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.72,
+            "play_rate": 2.71,
             "avg_place": 4.32,
             "top4_rate": 0.532,
             "win_rate": 0.133,
@@ -340,7 +340,7 @@
         },
         {
             "name": "Armadura de Warmog",
-            "play_rate": 2.7,
+            "play_rate": 2.69,
             "avg_place": 4.21,
             "top4_rate": 0.555,
             "win_rate": 0.146,
@@ -348,8 +348,8 @@
                 "Braum",
                 "Amumu",
                 "Thresh",
-                "Dr. Mundo",
-                "Shyvana"
+                "Shyvana",
+                "Dr. Mundo"
             ]
         },
         {
@@ -375,8 +375,8 @@
             "top_users": [
                 "Lee Sin",
                 "Garen",
-                "Yone",
                 "Pyke",
+                "Yone",
                 "Yasuo"
             ]
         },
@@ -385,20 +385,20 @@
             "play_rate": 2.17,
             "avg_place": 4.17,
             "top4_rate": 0.5670000000000001,
-            "win_rate": 0.146,
+            "win_rate": 0.145,
             "top_users": [
                 "Alistar",
                 "Braum",
                 "Shyvana",
                 "Zac",
-                "Garen"
+                "Swain"
             ]
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.07,
+            "play_rate": 2.06,
             "avg_place": 4.24,
-            "top4_rate": 0.547,
+            "top4_rate": 0.5479999999999999,
             "win_rate": 0.139,
             "top_users": [
                 "Kai'Sa",
@@ -409,5 +409,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-26T21:59:52-03:00"
+    "fetched_at": "2026-12-27T14:29:30-03:00"
 }
