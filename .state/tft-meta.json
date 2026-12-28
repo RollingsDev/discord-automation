@@ -50,7 +50,7 @@
             "name": "Rock Draven & Kai'Sa",
             "play_rate": 0.49,
             "avg_place": 4.14,
-            "top4_rate": 0.556,
+            "top4_rate": 0.557,
             "win_rate": 0.175,
             "units": [
                 "Olaf",
@@ -88,18 +88,17 @@
         {
             "name": "Gu Feng Xayah & Wukong",
             "play_rate": 0.17,
-            "avg_place": 4.16,
-            "top4_rate": 0.5479999999999999,
-            "win_rate": 0.17800000000000002,
+            "avg_place": 4.15,
+            "top4_rate": 0.55,
+            "win_rate": 0.179,
             "units": [
                 "Leona",
                 "Wukong",
                 "Xayah",
                 "Lee Sin",
-                "Dr. Mundo",
-                "Janna",
-                "Miss Fortune",
-                "Rell"
+                "K'Sante",
+                "Alune",
+                "Miss Fortune"
             ],
             "unit_items": {
                 "Wukong": [
@@ -115,18 +114,15 @@
                 "Lee Sin": [
                     "Sedenta por Sangue",
                     "Limiar da Noite"
-                ],
-                "Dr. Mundo": [
-                    "Armadura de Warmog"
                 ]
             }
         },
         {
             "name": "Colosso Vayne & Zac",
-            "play_rate": 0.52,
+            "play_rate": 0.51,
             "avg_place": 4.26,
             "top4_rate": 0.561,
-            "win_rate": 0.098,
+            "win_rate": 0.0983,
             "units": [
                 "Olaf",
                 "Vayne",
@@ -148,7 +144,7 @@
                 ],
                 "Graves": [
                     "Gume do Infinito",
-                    "Lâmina Mortal"
+                    "Sinal de Sterak"
                 ],
                 "Zac": [
                     "Proteção Imutável",
@@ -161,8 +157,8 @@
             "name": "Pentakill Kayle & Yorick",
             "play_rate": 0.34,
             "avg_place": 4.27,
-            "top4_rate": 0.56,
-            "win_rate": 0.0796,
+            "top4_rate": 0.5589999999999999,
+            "win_rate": 0.079,
             "units": [
                 "Olaf",
                 "Bardo",
@@ -178,21 +174,21 @@
                     "Cajado do Vazio"
                 ],
                 "Kayle": [
-                    "Manopla Adornada",
                     "Mangual do Guerreiro",
-                    "Capuz da Morte de Rabadon"
+                    "Capuz da Morte de Rabadon",
+                    "Lâmina da Fúria de Guinsoo"
                 ],
                 "Locke": [
-                    "Limiar da Noite",
-                    "Sedenta por Sangue"
+                    "Manopla Adornada",
+                    "Limiar da Noite"
                 ],
                 "Mel": [
                     "Cajado do Vazio"
                 ],
                 "Yorick": [
-                    "Centelha Iônica",
                     "Placa Gargolítica",
-                    "Juramento do Protetor"
+                    "Centelha Iônica",
+                    "Semblante Espiritual"
                 ]
             }
         }
@@ -318,10 +314,10 @@
             "win_rate": 0.151,
             "top_users": [
                 "Seraphine",
-                "Bardo",
                 "Rakan",
+                "Bardo",
                 "Yuumi",
-                "Vladimir"
+                "Kayle"
             ]
         },
         {
@@ -368,7 +364,7 @@
         },
         {
             "name": "Sinal de Sterak",
-            "play_rate": 2.23,
+            "play_rate": 2.22,
             "avg_place": 4.13,
             "top4_rate": 0.5710000000000001,
             "win_rate": 0.155,
@@ -391,7 +387,7 @@
                 "Braum",
                 "Shyvana",
                 "Zac",
-                "Swain"
+                "Garen"
             ]
         },
         {
@@ -409,5 +405,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-27T14:29:30-03:00"
+    "fetched_at": "2026-12-27T22:34:37-03:00"
 }
