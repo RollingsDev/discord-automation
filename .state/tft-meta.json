@@ -7,19 +7,19 @@
     "comps": [
         {
             "name": "K/DA Qiyana & Evelynn",
-            "play_rate": 0.4,
-            "avg_place": 4.11,
-            "top4_rate": 0.58,
-            "win_rate": 0.13699999999999998,
+            "play_rate": 0.41,
+            "avg_place": 4.09,
+            "top4_rate": 0.583,
+            "win_rate": 0.138,
             "units": [
                 "Kennen",
                 "Qiyana",
-                "Samira",
                 "Ekko",
                 "Evelynn",
-                "Graves",
                 "K'Sante",
-                "Aurora"
+                "Aurora",
+                "Graves",
+                "Akali"
             ],
             "unit_items": {
                 "Qiyana": [
@@ -35,56 +35,20 @@
                     "Lança de Shojin",
                     "Mangual do Guerreiro"
                 ],
-                "Graves": [
-                    "Mão da Justiça"
-                ],
                 "K'Sante": [
                     "Proteção Imutável"
                 ],
                 "Aurora": [
                     "Efeito Vermelho"
-                ]
-            }
-        },
-        {
-            "name": "Gu Feng Xayah & Wukong",
-            "play_rate": 0.17,
-            "avg_place": 4.14,
-            "top4_rate": 0.552,
-            "win_rate": 0.18,
-            "units": [
-                "Leona",
-                "Wukong",
-                "Xayah",
-                "Lee Sin",
-                "K'Sante",
-                "Dr. Mundo",
-                "Miss Fortune",
-                "Rell"
-            ],
-            "unit_items": {
-                "Wukong": [
-                    "Semblante Espiritual",
-                    "Armadura de Warmog",
-                    "Juramento do Protetor"
                 ],
-                "Xayah": [
-                    "Gume do Infinito",
-                    "Último Sussurro",
-                    "Mata-Gigantes"
-                ],
-                "Lee Sin": [
-                    "Sedenta por Sangue",
-                    "Limiar da Noite"
-                ],
-                "Rell": [
-                    "Placa Gargolítica"
+                "Graves": [
+                    "Mão da Justiça"
                 ]
             }
         },
         {
             "name": "Rock Draven & Kai'Sa",
-            "play_rate": 0.5,
+            "play_rate": 0.51,
             "avg_place": 4.14,
             "top4_rate": 0.557,
             "win_rate": 0.175,
@@ -110,23 +74,94 @@
                 ],
                 "Kai'Sa": [
                     "Último Sussurro",
-                    "Emblema de Illbeats",
-                    "Efeito Vermelho"
+                    "Efeito Vermelho",
+                    "Fúria do Cráquem"
                 ],
                 "Swain": [
                     "Juramento do Protetor"
                 ],
                 "Vayne": [
-                    "Efeito Vermelho"
+                    "Emblema de Illbeats"
+                ]
+            }
+        },
+        {
+            "name": "Gu Feng Xayah & Wukong",
+            "play_rate": 0.17,
+            "avg_place": 4.15,
+            "top4_rate": 0.551,
+            "win_rate": 0.17800000000000002,
+            "units": [
+                "K'Sante",
+                "Leona",
+                "Wukong",
+                "Xayah",
+                "Alune",
+                "Dr. Mundo",
+                "Janna",
+                "Miss Fortune"
+            ],
+            "unit_items": {
+                "K'Sante": [
+                    "Placa Gargolítica"
+                ],
+                "Wukong": [
+                    "Semblante Espiritual",
+                    "Armadura de Warmog",
+                    "Stemmaguarda"
+                ],
+                "Xayah": [
+                    "Gume do Infinito",
+                    "Último Sussurro",
+                    "Mata-Gigantes"
+                ]
+            }
+        },
+        {
+            "name": "Guarda-costas Jax & Seraphine",
+            "play_rate": 0.45,
+            "avg_place": 4.28,
+            "top4_rate": 0.535,
+            "win_rate": 0.17800000000000002,
+            "units": [
+                "Kennen",
+                "Lillia",
+                "Jax",
+                "Nasus",
+                "Seraphine",
+                "K'Sante",
+                "Vi",
+                "Leona"
+            ],
+            "unit_items": {
+                "Kennen": [
+                    "Manopla Adornada"
+                ],
+                "Jax": [
+                    "Auronúcleo",
+                    "Perdição de Lich",
+                    "Lança de Shojin Radiante"
+                ],
+                "Nasus": [
+                    "Centelha Iônica",
+                    "Determinação Titânica"
+                ],
+                "Seraphine": [
+                    "Cajado do Vazio",
+                    "Morellonomicon",
+                    "Lança de Shojin"
+                ],
+                "Vi": [
+                    "Emblema de Guarda-costas"
                 ]
             }
         },
         {
             "name": "Colosso Vayne & Zac",
-            "play_rate": 0.51,
-            "avg_place": 4.26,
-            "top4_rate": 0.561,
-            "win_rate": 0.0983,
+            "play_rate": 0.52,
+            "avg_place": 4.28,
+            "top4_rate": 0.5589999999999999,
+            "win_rate": 0.09720000000000001,
             "units": [
                 "Olaf",
                 "Vayne",
@@ -156,45 +191,6 @@
                     "Armadura de Warmog"
                 ]
             }
-        },
-        {
-            "name": "Pentakill Kayle & Yorick",
-            "play_rate": 0.34,
-            "avg_place": 4.27,
-            "top4_rate": 0.5589999999999999,
-            "win_rate": 0.0793,
-            "units": [
-                "Olaf",
-                "Bardo",
-                "Galio",
-                "Swain",
-                "Kayle",
-                "Locke",
-                "Mel",
-                "Yorick"
-            ],
-            "unit_items": {
-                "Bardo": [
-                    "Cajado do Vazio"
-                ],
-                "Kayle": [
-                    "Mangual do Guerreiro",
-                    "Capuz da Morte de Rabadon",
-                    "Mata-Gigantes"
-                ],
-                "Locke": [
-                    "Manopla Adornada",
-                    "Limiar da Noite"
-                ],
-                "Mel": [
-                    "Cajado do Vazio"
-                ],
-                "Yorick": [
-                    "Placa Gargolítica",
-                    "Centelha Iônica",
-                    "Semblante Espiritual"
-                ]
-            }
         }
     ],
     "items": [
@@ -214,7 +210,7 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.78,
+            "play_rate": 3.79,
             "avg_place": 4.34,
             "top4_rate": 0.529,
             "win_rate": 0.145,
@@ -228,7 +224,7 @@
         },
         {
             "name": "Semblante Espiritual",
-            "play_rate": 3.68,
+            "play_rate": 3.69,
             "avg_place": 4.33,
             "top4_rate": 0.532,
             "win_rate": 0.133,
@@ -255,8 +251,22 @@
             ]
         },
         {
+            "name": "Manopla Adornada",
+            "play_rate": 3.37,
+            "avg_place": 4.34,
+            "top4_rate": 0.53,
+            "win_rate": 0.135,
+            "top_users": [
+                "Seraphine",
+                "Evelynn",
+                "Ahri",
+                "Nidalee",
+                "Kayle"
+            ]
+        },
+        {
             "name": "Gume do Infinito",
-            "play_rate": 3.36,
+            "play_rate": 3.35,
             "avg_place": 4.39,
             "top4_rate": 0.517,
             "win_rate": 0.133,
@@ -265,21 +275,7 @@
                 "Draven",
                 "Ashe",
                 "Jinx",
-                "Aphelios"
-            ]
-        },
-        {
-            "name": "Manopla Adornada",
-            "play_rate": 3.36,
-            "avg_place": 4.34,
-            "top4_rate": 0.531,
-            "win_rate": 0.135,
-            "top_users": [
-                "Seraphine",
-                "Evelynn",
-                "Ahri",
-                "Nidalee",
-                "Kayle"
+                "Senna"
             ]
         },
         {
@@ -300,7 +296,7 @@
             "name": "Stemmaguarda",
             "play_rate": 2.9,
             "avg_place": 4.26,
-            "top4_rate": 0.544,
+            "top4_rate": 0.5429999999999999,
             "win_rate": 0.142,
             "top_users": [
                 "Annie",
@@ -319,15 +315,15 @@
             "top_users": [
                 "Seraphine",
                 "Bardo",
-                "Yuumi",
                 "Rakan",
-                "Mel"
+                "Yuumi",
+                "Nidalee"
             ]
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.68,
-            "avg_place": 4.33,
+            "play_rate": 2.67,
+            "avg_place": 4.32,
             "top4_rate": 0.531,
             "win_rate": 0.133,
             "top_users": [
@@ -345,11 +341,25 @@
             "top4_rate": 0.556,
             "win_rate": 0.146,
             "top_users": [
-                "Braum",
                 "Thresh",
+                "Braum",
                 "Nasus",
                 "Dr. Mundo",
                 "Shyvana"
+            ]
+        },
+        {
+            "name": "Luvas do Ladrão",
+            "play_rate": 2.26,
+            "avg_place": 3.97,
+            "top4_rate": 0.597,
+            "win_rate": 0.17300000000000001,
+            "top_users": [
+                "Yone",
+                "Locke",
+                "Vi",
+                "Nunu e Willump",
+                "Leona"
             ]
         },
         {
@@ -364,20 +374,6 @@
                 "Pyke",
                 "Yone",
                 "Yasuo"
-            ]
-        },
-        {
-            "name": "Luvas do Ladrão",
-            "play_rate": 2.26,
-            "avg_place": 3.97,
-            "top4_rate": 0.597,
-            "win_rate": 0.17300000000000001,
-            "top_users": [
-                "Yone",
-                "Locke",
-                "Vi",
-                "Leona",
-                "Nunu e Willump"
             ]
         },
         {
@@ -396,7 +392,7 @@
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.09,
+            "play_rate": 2.08,
             "avg_place": 4.25,
             "top4_rate": 0.545,
             "win_rate": 0.138,
@@ -409,5 +405,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-29T00:57:01-03:00"
+    "fetched_at": "2026-12-29T16:03:57-03:00"
 }
