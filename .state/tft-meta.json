@@ -6,43 +6,38 @@
     "rank_filter": "Platinum+",
     "comps": [
         {
-            "name": "K/DA Qiyana & Evelynn",
-            "play_rate": 0.41,
-            "avg_place": 4.09,
-            "top4_rate": 0.583,
-            "win_rate": 0.138,
+            "name": "Gu Feng Xayah & Wukong",
+            "play_rate": 0.17,
+            "avg_place": 4.14,
+            "top4_rate": 0.5529999999999999,
+            "win_rate": 0.179,
             "units": [
-                "Kennen",
-                "Qiyana",
-                "Ekko",
-                "Evelynn",
-                "K'Sante",
-                "Aurora",
-                "Graves",
-                "Akali"
+                "Wukong",
+                "Xayah",
+                "Lee Sin",
+                "Illaoi",
+                "Lucian",
+                "Galio",
+                "Yuumi",
+                "Janna"
             ],
             "unit_items": {
-                "Qiyana": [
-                    "Limiar da Noite",
-                    "Lâmina Mortal",
-                    "Gume do Infinito"
+                "Wukong": [
+                    "Semblante Espiritual",
+                    "Armadura de Warmog",
+                    "Stemmaguarda"
                 ],
-                "Ekko": [
-                    "Proteção Imutável"
+                "Xayah": [
+                    "Gume do Infinito",
+                    "Último Sussurro",
+                    "Mata-Gigantes"
                 ],
-                "Evelynn": [
-                    "Dente de Na'Shor",
-                    "Lança de Shojin",
-                    "Mangual do Guerreiro"
+                "Lee Sin": [
+                    "Sedenta por Sangue",
+                    "Limiar da Noite"
                 ],
-                "K'Sante": [
-                    "Proteção Imutável"
-                ],
-                "Aurora": [
-                    "Efeito Vermelho"
-                ],
-                "Graves": [
-                    "Mão da Justiça"
+                "Yuumi": [
+                    "Morellonomicon"
                 ]
             }
         },
@@ -74,46 +69,50 @@
                 ],
                 "Kai'Sa": [
                     "Último Sussurro",
-                    "Efeito Vermelho",
-                    "Fúria do Cráquem"
+                    "Emblema de Illbeats",
+                    "Efeito Vermelho"
                 ],
                 "Swain": [
                     "Juramento do Protetor"
                 ],
                 "Vayne": [
-                    "Emblema de Illbeats"
+                    "Efeito Vermelho"
                 ]
             }
         },
         {
-            "name": "Gu Feng Xayah & Wukong",
-            "play_rate": 0.17,
-            "avg_place": 4.15,
-            "top4_rate": 0.551,
-            "win_rate": 0.17800000000000002,
+            "name": "Colosso Vayne & Zac",
+            "play_rate": 0.52,
+            "avg_place": 4.27,
+            "top4_rate": 0.56,
+            "win_rate": 0.0973,
             "units": [
-                "K'Sante",
-                "Leona",
-                "Wukong",
-                "Xayah",
-                "Alune",
-                "Dr. Mundo",
-                "Janna",
-                "Miss Fortune"
+                "Olaf",
+                "Vayne",
+                "Yorick",
+                "Taric",
+                "Graves",
+                "Zac",
+                "Pyke",
+                "Twisted Fate"
             ],
             "unit_items": {
-                "K'Sante": [
-                    "Placa Gargolítica"
-                ],
-                "Wukong": [
-                    "Semblante Espiritual",
-                    "Armadura de Warmog",
-                    "Stemmaguarda"
-                ],
-                "Xayah": [
-                    "Gume do Infinito",
+                "Vayne": [
                     "Último Sussurro",
-                    "Mata-Gigantes"
+                    "Gume do Infinito",
+                    "Lâmina da Fúria de Guinsoo"
+                ],
+                "Yorick": [
+                    "Proteção Imutável"
+                ],
+                "Graves": [
+                    "Gume do Infinito",
+                    "Sinal de Sterak"
+                ],
+                "Zac": [
+                    "Proteção Imutável",
+                    "Capa de Fogo Solar",
+                    "Armadura de Warmog"
                 ]
             }
         },
@@ -121,7 +120,7 @@
             "name": "Guarda-costas Jax & Seraphine",
             "play_rate": 0.45,
             "avg_place": 4.28,
-            "top4_rate": 0.535,
+            "top4_rate": 0.536,
             "win_rate": 0.17800000000000002,
             "units": [
                 "Kennen",
@@ -153,42 +152,6 @@
                 ],
                 "Vi": [
                     "Emblema de Guarda-costas"
-                ]
-            }
-        },
-        {
-            "name": "Colosso Vayne & Zac",
-            "play_rate": 0.52,
-            "avg_place": 4.28,
-            "top4_rate": 0.5589999999999999,
-            "win_rate": 0.09720000000000001,
-            "units": [
-                "Olaf",
-                "Vayne",
-                "Yorick",
-                "Taric",
-                "Graves",
-                "Zac",
-                "Pyke",
-                "Twisted Fate"
-            ],
-            "unit_items": {
-                "Vayne": [
-                    "Último Sussurro",
-                    "Gume do Infinito",
-                    "Lâmina da Fúria de Guinsoo"
-                ],
-                "Yorick": [
-                    "Proteção Imutável"
-                ],
-                "Graves": [
-                    "Gume do Infinito",
-                    "Sinal de Sterak"
-                ],
-                "Zac": [
-                    "Proteção Imutável",
-                    "Capa de Fogo Solar",
-                    "Armadura de Warmog"
                 ]
             }
         }
@@ -282,7 +245,7 @@
             "name": "Morellonomicon",
             "play_rate": 2.96,
             "avg_place": 4.29,
-            "top4_rate": 0.537,
+            "top4_rate": 0.536,
             "win_rate": 0.14400000000000002,
             "top_users": [
                 "Seraphine",
@@ -308,23 +271,23 @@
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.86,
+            "play_rate": 2.87,
             "avg_place": 4.19,
-            "top4_rate": 0.5579999999999999,
+            "top4_rate": 0.557,
             "win_rate": 0.15,
             "top_users": [
                 "Seraphine",
-                "Bardo",
                 "Rakan",
+                "Bardo",
                 "Yuumi",
                 "Nidalee"
             ]
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.67,
+            "play_rate": 2.66,
             "avg_place": 4.32,
-            "top4_rate": 0.531,
+            "top4_rate": 0.532,
             "win_rate": 0.133,
             "top_users": [
                 "Draven",
@@ -339,13 +302,13 @@
             "play_rate": 2.64,
             "avg_place": 4.21,
             "top4_rate": 0.556,
-            "win_rate": 0.146,
+            "win_rate": 0.145,
             "top_users": [
                 "Thresh",
                 "Braum",
                 "Nasus",
-                "Dr. Mundo",
-                "Shyvana"
+                "Shyvana",
+                "Dr. Mundo"
             ]
         },
         {
@@ -405,5 +368,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-29T16:03:57-03:00"
+    "fetched_at": "2026-12-29T23:07:55-03:00"
 }
