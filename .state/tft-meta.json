@@ -6,42 +6,6 @@
     "rank_filter": "Platinum+",
     "comps": [
         {
-            "name": "Gu Feng Xayah & Wukong",
-            "play_rate": 0.17,
-            "avg_place": 4.14,
-            "top4_rate": 0.5529999999999999,
-            "win_rate": 0.179,
-            "units": [
-                "Wukong",
-                "Xayah",
-                "Lee Sin",
-                "Illaoi",
-                "Lucian",
-                "Galio",
-                "Yuumi",
-                "Janna"
-            ],
-            "unit_items": {
-                "Wukong": [
-                    "Semblante Espiritual",
-                    "Armadura de Warmog",
-                    "Stemmaguarda"
-                ],
-                "Xayah": [
-                    "Gume do Infinito",
-                    "Último Sussurro",
-                    "Mata-Gigantes"
-                ],
-                "Lee Sin": [
-                    "Sedenta por Sangue",
-                    "Limiar da Noite"
-                ],
-                "Yuumi": [
-                    "Morellonomicon"
-                ]
-            }
-        },
-        {
             "name": "Rock Draven & Kai'Sa",
             "play_rate": 0.51,
             "avg_place": 4.14,
@@ -81,11 +45,50 @@
             }
         },
         {
+            "name": "Gu Feng Xayah & Wukong",
+            "play_rate": 0.17,
+            "avg_place": 4.15,
+            "top4_rate": 0.551,
+            "win_rate": 0.17800000000000002,
+            "units": [
+                "Leona",
+                "Wukong",
+                "Xayah",
+                "Lee Sin",
+                "K'Sante",
+                "Dr. Mundo",
+                "Miss Fortune",
+                "Rell"
+            ],
+            "unit_items": {
+                "Wukong": [
+                    "Semblante Espiritual",
+                    "Armadura de Warmog",
+                    "Stemmaguarda"
+                ],
+                "Xayah": [
+                    "Gume do Infinito",
+                    "Último Sussurro",
+                    "Mata-Gigantes"
+                ],
+                "Lee Sin": [
+                    "Sedenta por Sangue",
+                    "Limiar da Noite"
+                ],
+                "K'Sante": [
+                    "Placa Gargolítica"
+                ],
+                "Rell": [
+                    "Placa Gargolítica"
+                ]
+            }
+        },
+        {
             "name": "Colosso Vayne & Zac",
             "play_rate": 0.52,
             "avg_place": 4.27,
             "top4_rate": 0.56,
-            "win_rate": 0.0973,
+            "win_rate": 0.09720000000000001,
             "units": [
                 "Olaf",
                 "Vayne",
@@ -161,7 +164,7 @@
             "name": "Placa Gargolítica",
             "play_rate": 5.52,
             "avg_place": 4.45,
-            "top4_rate": 0.508,
+            "top4_rate": 0.507,
             "win_rate": 0.125,
             "top_users": [
                 "Thresh",
@@ -173,9 +176,9 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.79,
+            "play_rate": 3.81,
             "avg_place": 4.34,
-            "top4_rate": 0.529,
+            "top4_rate": 0.528,
             "win_rate": 0.145,
             "top_users": [
                 "Jax",
@@ -194,8 +197,8 @@
             "top_users": [
                 "Thresh",
                 "Amumu",
-                "Nasus",
                 "Braum",
+                "Nasus",
                 "Shyvana"
             ]
         },
@@ -203,7 +206,7 @@
             "name": "Lâmina da Fúria de Guinsoo",
             "play_rate": 3.61,
             "avg_place": 4.44,
-            "top4_rate": 0.51,
+            "top4_rate": 0.511,
             "win_rate": 0.121,
             "top_users": [
                 "Kai'Sa",
@@ -215,9 +218,9 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.37,
+            "play_rate": 3.38,
             "avg_place": 4.34,
-            "top4_rate": 0.53,
+            "top4_rate": 0.529,
             "win_rate": 0.135,
             "top_users": [
                 "Seraphine",
@@ -229,9 +232,9 @@
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.35,
+            "play_rate": 3.34,
             "avg_place": 4.39,
-            "top4_rate": 0.517,
+            "top4_rate": 0.518,
             "win_rate": 0.133,
             "top_users": [
                 "Jhin",
@@ -246,7 +249,7 @@
             "play_rate": 2.96,
             "avg_place": 4.29,
             "top4_rate": 0.536,
-            "win_rate": 0.14400000000000002,
+            "win_rate": 0.14300000000000002,
             "top_users": [
                 "Seraphine",
                 "Rakan",
@@ -264,28 +267,28 @@
             "top_users": [
                 "Annie",
                 "Nasus",
+                "Thresh",
                 "Braum",
-                "Amumu",
-                "Thresh"
+                "Amumu"
             ]
         },
         {
             "name": "Cajado do Vazio",
             "play_rate": 2.87,
-            "avg_place": 4.19,
+            "avg_place": 4.2,
             "top4_rate": 0.557,
-            "win_rate": 0.15,
+            "win_rate": 0.149,
             "top_users": [
                 "Seraphine",
+                "Gwen",
                 "Rakan",
                 "Bardo",
-                "Yuumi",
-                "Nidalee"
+                "Yuumi"
             ]
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.66,
+            "play_rate": 2.65,
             "avg_place": 4.32,
             "top4_rate": 0.532,
             "win_rate": 0.133,
@@ -299,16 +302,16 @@
         },
         {
             "name": "Armadura de Warmog",
-            "play_rate": 2.64,
+            "play_rate": 2.63,
             "avg_place": 4.21,
             "top4_rate": 0.556,
-            "win_rate": 0.145,
+            "win_rate": 0.146,
             "top_users": [
                 "Thresh",
                 "Braum",
-                "Nasus",
                 "Shyvana",
-                "Dr. Mundo"
+                "Dr. Mundo",
+                "Nasus"
             ]
         },
         {
@@ -321,8 +324,8 @@
                 "Yone",
                 "Locke",
                 "Vi",
-                "Nunu e Willump",
-                "Leona"
+                "Leona",
+                "Nunu e Willump"
             ]
         },
         {
@@ -341,7 +344,7 @@
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.22,
+            "play_rate": 2.21,
             "avg_place": 4.18,
             "top4_rate": 0.565,
             "win_rate": 0.14400000000000002,
@@ -368,5 +371,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-29T23:07:55-03:00"
+    "fetched_at": "2026-12-30T15:41:28-03:00"
 }
