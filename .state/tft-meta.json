@@ -8,8 +8,8 @@
         {
             "name": "Rock Draven & Kai'Sa",
             "play_rate": 0.51,
-            "avg_place": 4.14,
-            "top4_rate": 0.557,
+            "avg_place": 4.13,
+            "top4_rate": 0.5589999999999999,
             "win_rate": 0.175,
             "units": [
                 "Olaf",
@@ -37,7 +37,7 @@
                     "Efeito Vermelho"
                 ],
                 "Swain": [
-                    "Juramento do Protetor"
+                    "Proteção Imutável"
                 ],
                 "Vayne": [
                     "Efeito Vermelho"
@@ -48,17 +48,17 @@
             "name": "Gu Feng Xayah & Wukong",
             "play_rate": 0.17,
             "avg_place": 4.15,
-            "top4_rate": 0.551,
-            "win_rate": 0.17800000000000002,
+            "top4_rate": 0.552,
+            "win_rate": 0.177,
             "units": [
-                "Leona",
                 "Wukong",
                 "Xayah",
                 "Lee Sin",
-                "K'Sante",
-                "Dr. Mundo",
-                "Miss Fortune",
-                "Rell"
+                "Illaoi",
+                "Lucian",
+                "Galio",
+                "Yuumi",
+                "Janna"
             ],
             "unit_items": {
                 "Wukong": [
@@ -73,66 +73,27 @@
                 ],
                 "Lee Sin": [
                     "Sedenta por Sangue",
-                    "Limiar da Noite"
-                ],
-                "K'Sante": [
-                    "Placa Gargolítica"
-                ],
-                "Rell": [
-                    "Placa Gargolítica"
-                ]
-            }
-        },
-        {
-            "name": "Colosso Vayne & Zac",
-            "play_rate": 0.52,
-            "avg_place": 4.27,
-            "top4_rate": 0.56,
-            "win_rate": 0.09720000000000001,
-            "units": [
-                "Olaf",
-                "Vayne",
-                "Yorick",
-                "Taric",
-                "Graves",
-                "Zac",
-                "Pyke",
-                "Twisted Fate"
-            ],
-            "unit_items": {
-                "Vayne": [
-                    "Último Sussurro",
-                    "Gume do Infinito",
-                    "Lâmina da Fúria de Guinsoo"
-                ],
-                "Yorick": [
-                    "Proteção Imutável"
-                ],
-                "Graves": [
-                    "Gume do Infinito",
                     "Sinal de Sterak"
                 ],
-                "Zac": [
-                    "Proteção Imutável",
-                    "Capa de Fogo Solar",
-                    "Armadura de Warmog"
+                "Yuumi": [
+                    "Morellonomicon"
                 ]
             }
         },
         {
             "name": "Guarda-costas Jax & Seraphine",
             "play_rate": 0.45,
-            "avg_place": 4.28,
-            "top4_rate": 0.536,
-            "win_rate": 0.17800000000000002,
+            "avg_place": 4.27,
+            "top4_rate": 0.5379999999999999,
+            "win_rate": 0.179,
             "units": [
                 "Kennen",
-                "Lillia",
                 "Jax",
                 "Nasus",
                 "Seraphine",
                 "K'Sante",
                 "Vi",
+                "Lillia",
                 "Leona"
             ],
             "unit_items": {
@@ -155,6 +116,36 @@
                 ],
                 "Vi": [
                     "Emblema de Guarda-costas"
+                ]
+            }
+        },
+        {
+            "name": "Colosso Vayne & Zac",
+            "play_rate": 0.51,
+            "avg_place": 4.28,
+            "top4_rate": 0.5589999999999999,
+            "win_rate": 0.09720000000000001,
+            "units": [
+                "Olaf",
+                "Vayne",
+                "Yorick",
+                "Gnar",
+                "Braum",
+                "Draven",
+                "Yuumi",
+                "Twisted Fate"
+            ],
+            "unit_items": {
+                "Vayne": [
+                    "Último Sussurro",
+                    "Gume do Infinito",
+                    "Lâmina da Fúria de Guinsoo"
+                ],
+                "Yorick": [
+                    "Proteção Imutável"
+                ],
+                "Draven": [
+                    "Último Sussurro"
                 ]
             }
         }
@@ -204,7 +195,7 @@
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
-            "play_rate": 3.61,
+            "play_rate": 3.6,
             "avg_place": 4.44,
             "top4_rate": 0.511,
             "win_rate": 0.121,
@@ -218,8 +209,8 @@
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.38,
-            "avg_place": 4.34,
+            "play_rate": 3.39,
+            "avg_place": 4.35,
             "top4_rate": 0.529,
             "win_rate": 0.135,
             "top_users": [
@@ -247,7 +238,7 @@
         {
             "name": "Morellonomicon",
             "play_rate": 2.96,
-            "avg_place": 4.29,
+            "avg_place": 4.3,
             "top4_rate": 0.536,
             "win_rate": 0.14300000000000002,
             "top_users": [
@@ -274,16 +265,16 @@
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.87,
+            "play_rate": 2.88,
             "avg_place": 4.2,
-            "top4_rate": 0.557,
-            "win_rate": 0.149,
+            "top4_rate": 0.556,
+            "win_rate": 0.15,
             "top_users": [
                 "Seraphine",
                 "Gwen",
                 "Rakan",
-                "Bardo",
-                "Yuumi"
+                "Yuumi",
+                "Bardo"
             ]
         },
         {
@@ -371,5 +362,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-30T15:41:28-03:00"
+    "fetched_at": "2026-12-30T22:53:44-03:00"
 }
