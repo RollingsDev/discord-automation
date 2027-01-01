@@ -6,48 +6,50 @@
     "rank_filter": "Platinum+",
     "comps": [
         {
-            "name": "Gu Feng Xayah & Wukong",
-            "play_rate": 0.17,
-            "avg_place": 4.13,
-            "top4_rate": 0.5539999999999999,
-            "win_rate": 0.17800000000000002,
+            "name": "K/DA Qiyana & Evelynn",
+            "play_rate": 0.42,
+            "avg_place": 4.06,
+            "top4_rate": 0.588,
+            "win_rate": 0.141,
             "units": [
-                "Leona",
-                "Wukong",
-                "Xayah",
-                "Lee Sin",
+                "Kennen",
+                "Qiyana",
+                "Ekko",
+                "Evelynn",
                 "K'Sante",
-                "Alune",
-                "Miss Fortune",
-                "Rell"
+                "Aurora",
+                "Graves",
+                "Akali"
             ],
             "unit_items": {
-                "Wukong": [
-                    "Semblante Espiritual",
-                    "Armadura de Warmog",
-                    "Stemmaguarda"
+                "Qiyana": [
+                    "Limiar da Noite",
+                    "Lâmina Mortal",
+                    "Gume do Infinito"
                 ],
-                "Xayah": [
-                    "Gume do Infinito",
-                    "Último Sussurro",
-                    "Mata-Gigantes"
+                "Ekko": [
+                    "Proteção Imutável"
                 ],
-                "Lee Sin": [
-                    "Sedenta por Sangue",
-                    "Sinal de Sterak"
+                "Evelynn": [
+                    "Dente de Na'Shor",
+                    "Lança de Shojin",
+                    "Mangual do Guerreiro"
                 ],
                 "K'Sante": [
-                    "Placa Gargolítica"
+                    "Proteção Imutável"
                 ],
-                "Rell": [
-                    "Placa Gargolítica"
+                "Aurora": [
+                    "Efeito Vermelho"
+                ],
+                "Graves": [
+                    "Mão da Justiça"
                 ]
             }
         },
         {
             "name": "Rock Draven & Kai'Sa",
             "play_rate": 0.52,
-            "avg_place": 4.13,
+            "avg_place": 4.12,
             "top4_rate": 0.56,
             "win_rate": 0.175,
             "units": [
@@ -80,6 +82,42 @@
                 ],
                 "Vayne": [
                     "Efeito Vermelho"
+                ]
+            }
+        },
+        {
+            "name": "Gu Feng Xayah & Wukong",
+            "play_rate": 0.17,
+            "avg_place": 4.13,
+            "top4_rate": 0.555,
+            "win_rate": 0.17800000000000002,
+            "units": [
+                "K'Sante",
+                "Leona",
+                "Wukong",
+                "Xayah",
+                "Alune",
+                "Dr. Mundo",
+                "Lee Sin",
+                "Miss Fortune"
+            ],
+            "unit_items": {
+                "K'Sante": [
+                    "Placa Gargolítica"
+                ],
+                "Wukong": [
+                    "Semblante Espiritual",
+                    "Armadura de Warmog",
+                    "Stemmaguarda"
+                ],
+                "Xayah": [
+                    "Gume do Infinito",
+                    "Último Sussurro",
+                    "Mata-Gigantes"
+                ],
+                "Lee Sin": [
+                    "Sedenta por Sangue",
+                    "Limiar da Noite"
                 ]
             }
         },
@@ -132,10 +170,10 @@
                 "Olaf",
                 "Vayne",
                 "Yorick",
-                "Braum",
-                "Draven",
+                "Taric",
+                "Graves",
                 "Zac",
-                "Rakan",
+                "Pyke",
                 "Twisted Fate"
             ],
             "unit_items": {
@@ -147,8 +185,9 @@
                 "Yorick": [
                     "Proteção Imutável"
                 ],
-                "Draven": [
-                    "Último Sussurro"
+                "Graves": [
+                    "Gume do Infinito",
+                    "Lâmina Mortal"
                 ],
                 "Zac": [
                     "Proteção Imutável",
@@ -175,15 +214,15 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.82,
+            "play_rate": 3.83,
             "avg_place": 4.35,
-            "top4_rate": 0.528,
+            "top4_rate": 0.527,
             "win_rate": 0.145,
             "top_users": [
                 "Jax",
                 "Draven",
-                "Seraphine",
                 "Ahri",
+                "Seraphine",
                 "Senna"
             ]
         },
@@ -336,8 +375,8 @@
             "top_users": [
                 "Lee Sin",
                 "Garen",
-                "Pyke",
                 "Yasuo",
+                "Pyke",
                 "Yone"
             ]
         },
@@ -345,7 +384,7 @@
             "name": "Juramento do Protetor",
             "play_rate": 2.21,
             "avg_place": 4.18,
-            "top4_rate": 0.565,
+            "top4_rate": 0.564,
             "win_rate": 0.14400000000000002,
             "top_users": [
                 "Alistar",
@@ -370,5 +409,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-31T15:58:43-03:00"
+    "fetched_at": "2026-12-31T23:03:19-03:00"
 }
