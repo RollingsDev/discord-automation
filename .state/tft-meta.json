@@ -8,8 +8,8 @@
         {
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.42,
-            "avg_place": 4.06,
-            "top4_rate": 0.588,
+            "avg_place": 4.05,
+            "top4_rate": 0.59,
             "win_rate": 0.141,
             "units": [
                 "Kennen",
@@ -39,7 +39,7 @@
                     "Proteção Imutável"
                 ],
                 "Aurora": [
-                    "Efeito Vermelho"
+                    "Morellonomicon"
                 ],
                 "Graves": [
                     "Mão da Justiça"
@@ -50,7 +50,7 @@
             "name": "Rock Draven & Kai'Sa",
             "play_rate": 0.52,
             "avg_place": 4.12,
-            "top4_rate": 0.56,
+            "top4_rate": 0.561,
             "win_rate": 0.175,
             "units": [
                 "Olaf",
@@ -124,8 +124,8 @@
         {
             "name": "Guarda-costas Jax & Seraphine",
             "play_rate": 0.45,
-            "avg_place": 4.27,
-            "top4_rate": 0.5379999999999999,
+            "avg_place": 4.26,
+            "top4_rate": 0.539,
             "win_rate": 0.179,
             "units": [
                 "Kennen",
@@ -161,38 +161,41 @@
             }
         },
         {
-            "name": "Colosso Vayne & Zac",
-            "play_rate": 0.51,
+            "name": "Pentakill Kayle & Yorick",
+            "play_rate": 0.34,
             "avg_place": 4.28,
             "top4_rate": 0.5589999999999999,
-            "win_rate": 0.09720000000000001,
+            "win_rate": 0.078,
             "units": [
                 "Olaf",
-                "Vayne",
+                "Bardo",
+                "Galio",
+                "Swain",
+                "Kayle",
+                "Locke",
                 "Yorick",
-                "Taric",
-                "Graves",
-                "Zac",
-                "Pyke",
-                "Twisted Fate"
+                "Mel"
             ],
             "unit_items": {
-                "Vayne": [
-                    "Último Sussurro",
-                    "Gume do Infinito",
+                "Bardo": [
+                    "Cajado do Vazio"
+                ],
+                "Kayle": [
+                    "Mangual do Guerreiro",
+                    "Capuz da Morte de Rabadon",
                     "Lâmina da Fúria de Guinsoo"
                 ],
+                "Locke": [
+                    "Manopla Adornada",
+                    "Sedenta por Sangue"
+                ],
                 "Yorick": [
-                    "Proteção Imutável"
+                    "Centelha Iônica",
+                    "Placa Gargolítica",
+                    "Juramento do Protetor"
                 ],
-                "Graves": [
-                    "Gume do Infinito",
-                    "Lâmina Mortal"
-                ],
-                "Zac": [
-                    "Proteção Imutável",
-                    "Capa de Fogo Solar",
-                    "Armadura de Warmog"
+                "Mel": [
+                    "Cajado do Vazio"
                 ]
             }
         }
@@ -214,7 +217,7 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.83,
+            "play_rate": 3.84,
             "avg_place": 4.35,
             "top4_rate": 0.527,
             "win_rate": 0.145,
@@ -236,29 +239,29 @@
                 "Thresh",
                 "Amumu",
                 "Braum",
-                "Nasus",
-                "Shyvana"
+                "Shyvana",
+                "Nasus"
             ]
         },
         {
             "name": "Lâmina da Fúria de Guinsoo",
             "play_rate": 3.6,
-            "avg_place": 4.44,
-            "top4_rate": 0.511,
+            "avg_place": 4.43,
+            "top4_rate": 0.512,
             "win_rate": 0.121,
             "top_users": [
                 "Kai'Sa",
                 "Mordekaiser",
-                "Jinx",
                 "Jhin",
+                "Jinx",
                 "Aphelios"
             ]
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.4,
+            "play_rate": 3.41,
             "avg_place": 4.35,
-            "top4_rate": 0.529,
+            "top4_rate": 0.528,
             "win_rate": 0.135,
             "top_users": [
                 "Seraphine",
@@ -270,7 +273,7 @@
         },
         {
             "name": "Gume do Infinito",
-            "play_rate": 3.33,
+            "play_rate": 3.32,
             "avg_place": 4.38,
             "top4_rate": 0.519,
             "win_rate": 0.133,
@@ -299,7 +302,7 @@
         {
             "name": "Stemmaguarda",
             "play_rate": 2.9,
-            "avg_place": 4.26,
+            "avg_place": 4.27,
             "top4_rate": 0.5429999999999999,
             "win_rate": 0.142,
             "top_users": [
@@ -312,9 +315,9 @@
         },
         {
             "name": "Cajado do Vazio",
-            "play_rate": 2.88,
+            "play_rate": 2.89,
             "avg_place": 4.2,
-            "top4_rate": 0.556,
+            "top4_rate": 0.555,
             "win_rate": 0.15,
             "top_users": [
                 "Seraphine",
@@ -326,8 +329,8 @@
         },
         {
             "name": "Último Sussurro",
-            "play_rate": 2.63,
-            "avg_place": 4.32,
+            "play_rate": 2.62,
+            "avg_place": 4.31,
             "top4_rate": 0.5329999999999999,
             "win_rate": 0.133,
             "top_users": [
@@ -354,7 +357,7 @@
         },
         {
             "name": "Luvas do Ladrão",
-            "play_rate": 2.26,
+            "play_rate": 2.27,
             "avg_place": 3.97,
             "top4_rate": 0.597,
             "win_rate": 0.17300000000000001,
@@ -363,7 +366,7 @@
                 "Locke",
                 "Vi",
                 "Nunu e Willump",
-                "Leona"
+                "K'Sante"
             ]
         },
         {
@@ -376,15 +379,15 @@
                 "Lee Sin",
                 "Garen",
                 "Yasuo",
-                "Pyke",
-                "Yone"
+                "Yone",
+                "Pyke"
             ]
         },
         {
             "name": "Juramento do Protetor",
-            "play_rate": 2.21,
+            "play_rate": 2.2,
             "avg_place": 4.18,
-            "top4_rate": 0.564,
+            "top4_rate": 0.565,
             "win_rate": 0.14400000000000002,
             "top_users": [
                 "Alistar",
@@ -409,5 +412,5 @@
             ]
         }
     ],
-    "fetched_at": "2026-12-31T23:03:19-03:00"
+    "fetched_at": "2027-01-01T15:59:52-03:00"
 }
