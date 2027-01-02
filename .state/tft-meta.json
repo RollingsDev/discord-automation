@@ -9,7 +9,7 @@
             "name": "K/DA Qiyana & Evelynn",
             "play_rate": 0.42,
             "avg_place": 4.05,
-            "top4_rate": 0.591,
+            "top4_rate": 0.5920000000000001,
             "win_rate": 0.142,
             "units": [
                 "Kennen",
@@ -51,7 +51,7 @@
             "play_rate": 0.16,
             "avg_place": 4.12,
             "top4_rate": 0.557,
-            "win_rate": 0.179,
+            "win_rate": 0.17800000000000002,
             "units": [
                 "Leona",
                 "Wukong",
@@ -75,7 +75,7 @@
                 ],
                 "Lee Sin": [
                     "Sedenta por Sangue",
-                    "Limiar da Noite"
+                    "Sinal de Sterak"
                 ],
                 "Rell": [
                     "Placa Gargolítica"
@@ -84,9 +84,9 @@
         },
         {
             "name": "Rock Draven & Kai'Sa",
-            "play_rate": 0.52,
+            "play_rate": 0.53,
             "avg_place": 4.12,
-            "top4_rate": 0.561,
+            "top4_rate": 0.562,
             "win_rate": 0.175,
             "units": [
                 "Olaf",
@@ -164,7 +164,7 @@
             "name": "Pentakill Kayle & Yorick",
             "play_rate": 0.34,
             "avg_place": 4.28,
-            "top4_rate": 0.5589999999999999,
+            "top4_rate": 0.5579999999999999,
             "win_rate": 0.0779,
             "units": [
                 "Olaf",
@@ -173,8 +173,8 @@
                 "Swain",
                 "Kayle",
                 "Locke",
-                "Yorick",
-                "Mel"
+                "Mel",
+                "Yorick"
             ],
             "unit_items": {
                 "Bardo": [
@@ -189,13 +189,13 @@
                     "Manopla Adornada",
                     "Sedenta por Sangue"
                 ],
+                "Mel": [
+                    "Cajado do Vazio"
+                ],
                 "Yorick": [
                     "Centelha Iônica",
                     "Placa Gargolítica",
                     "Juramento do Protetor"
-                ],
-                "Mel": [
-                    "Cajado do Vazio"
                 ]
             }
         }
@@ -217,7 +217,7 @@
         },
         {
             "name": "Lança de Shojin",
-            "play_rate": 3.84,
+            "play_rate": 3.85,
             "avg_place": 4.35,
             "top4_rate": 0.527,
             "win_rate": 0.145,
@@ -252,14 +252,14 @@
             "top_users": [
                 "Kai'Sa",
                 "Mordekaiser",
-                "Jhin",
                 "Jinx",
+                "Jhin",
                 "Aphelios"
             ]
         },
         {
             "name": "Manopla Adornada",
-            "play_rate": 3.41,
+            "play_rate": 3.42,
             "avg_place": 4.35,
             "top4_rate": 0.528,
             "win_rate": 0.135,
@@ -268,7 +268,7 @@
                 "Evelynn",
                 "Ahri",
                 "Nidalee",
-                "Gwen"
+                "Kayle"
             ]
         },
         {
@@ -287,7 +287,7 @@
         },
         {
             "name": "Morellonomicon",
-            "play_rate": 2.96,
+            "play_rate": 2.95,
             "avg_place": 4.3,
             "top4_rate": 0.536,
             "win_rate": 0.14300000000000002,
@@ -308,8 +308,8 @@
             "top_users": [
                 "Annie",
                 "Thresh",
-                "Nasus",
                 "Braum",
+                "Nasus",
                 "Amumu"
             ]
         },
@@ -328,22 +328,8 @@
             ]
         },
         {
-            "name": "Último Sussurro",
-            "play_rate": 2.62,
-            "avg_place": 4.31,
-            "top4_rate": 0.5329999999999999,
-            "win_rate": 0.133,
-            "top_users": [
-                "Draven",
-                "Kai'Sa",
-                "Jhin",
-                "Jinx",
-                "Ashe"
-            ]
-        },
-        {
             "name": "Armadura de Warmog",
-            "play_rate": 2.62,
+            "play_rate": 2.61,
             "avg_place": 4.21,
             "top4_rate": 0.556,
             "win_rate": 0.146,
@@ -356,10 +342,24 @@
             ]
         },
         {
+            "name": "Último Sussurro",
+            "play_rate": 2.61,
+            "avg_place": 4.31,
+            "top4_rate": 0.534,
+            "win_rate": 0.133,
+            "top_users": [
+                "Draven",
+                "Kai'Sa",
+                "Jhin",
+                "Jinx",
+                "Ashe"
+            ]
+        },
+        {
             "name": "Luvas do Ladrão",
             "play_rate": 2.27,
-            "avg_place": 3.97,
-            "top4_rate": 0.597,
+            "avg_place": 3.98,
+            "top4_rate": 0.596,
             "win_rate": 0.17300000000000001,
             "top_users": [
                 "Yone",
@@ -399,9 +399,9 @@
         },
         {
             "name": "Efeito Vermelho",
-            "play_rate": 2.07,
+            "play_rate": 2.06,
             "avg_place": 4.25,
-            "top4_rate": 0.546,
+            "top4_rate": 0.545,
             "win_rate": 0.138,
             "top_users": [
                 "Kai'Sa",
@@ -412,5 +412,5 @@
             ]
         }
     ],
-    "fetched_at": "2027-01-01T23:10:04-03:00"
+    "fetched_at": "2027-01-02T14:31:16-03:00"
 }
